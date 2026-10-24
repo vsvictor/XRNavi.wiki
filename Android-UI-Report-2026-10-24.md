@@ -9,6 +9,8 @@
 - Увімкнено контрастні системні індикатори Android для світлої та темної тем.
 - Застосунок запущено на Android-пристрої; після старту crash у `AndroidRuntime` не виявлено.
 - iOS-застосунок зібрано через Xcode, встановлено й запущено в iPhone 16 Pro Simulator. Отримано окремі свіжі скриншоти S01 у світлій і темній темах.
+- Для повторної публікації додано справжні скриншоти S01 в Landscape на Android та iOS у світлій і темній темах. Усі чотири файли мають ландшафтне співвідношення сторін.
+- Щоб отримати iOS Landscape, використано окрему Simulator-збірку з тимчасовим Xcode build-setting, що дозволяє лише Landscape-орієнтації; Compose UI та вихідні файли застосунку не змінювалися. CoreSimulator не надав керування фізичним поворотом пристрою.
 - Світлий S01 візуально оглянуто у viewport, наближеному до еталона Figma. Поля входу порожні, тоді як на еталоні показаний приклад заповнення; вбудовані шрифти Inter / Roboto Condensed / Space Grotesk не підключені.
 - Мапа є статичною демонстрацією, а не інтеграцією Map SDK чи навігацією. Атрибуція прямо позначає відсутність SDK.
 - Стан Expanded наразі не показує основну кнопку дії; це відома невідповідність вимозі видимості дії та залишається невирішеним дефектом.
@@ -29,21 +31,37 @@
 
 Для перевірки S01 розмір дисплея Android тимчасово задавався як 536 × 1164 px при щільності 213 dpi (приблизно 403 × 875 dp), щоб наблизити ширину до Figma portrait frame. Це планшетний пристрій із тестовим viewport, не телефон. Скриншоти мапи зроблено в тому самому viewport.
 
-### Android — S01, світла тема
+### Android — S01 Portrait, світла тема
 
 ![S01 Android — Light](images/xrnavi-android-s01-light-2026-10-24.png)
 
-### Android — S01, темна тема
+### Android — S01 Portrait, темна тема
 
 ![S01 Android — Dark](images/xrnavi-android-s01-dark-2026-10-24.png)
 
-### iOS — S01, світла тема
+### Android — S01 Landscape, світла тема
+
+![S01 Android Landscape — Light](images/xrnavi-android-s01-landscape-light-2026-10-24.png)
+
+### Android — S01 Landscape, темна тема
+
+![S01 Android Landscape — Dark](images/xrnavi-android-s01-landscape-dark-2026-10-24.png)
+
+### iOS — S01 Portrait, світла тема
 
 ![S01 iOS — Light](images/xrnavi-ios-s01-light-2026-10-24.png)
 
-### iOS — S01, темна тема
+### iOS — S01 Portrait, темна тема
 
 ![S01 iOS — Dark](images/xrnavi-ios-s01-dark-2026-10-24.png)
+
+### iOS — S01 Landscape, світла тема
+
+![S01 iOS Landscape — Light](images/xrnavi-ios-s01-landscape-light-2026-10-24.png)
+
+### iOS — S01 Landscape, темна тема
+
+![S01 iOS Landscape — Dark](images/xrnavi-ios-s01-landscape-dark-2026-10-24.png)
 
 ### Android — демонстраційна мапа, Collapsed
 
@@ -57,4 +75,4 @@
 
 ![Map Bottom Sheet — Expanded](images/xrnavi-android-map-expanded-2026-10-24.png)
 
-**Примітка:** цього разу iOS-скриншоти підтверджують лише S01 у двох темах. Для твердження, що всі екрани й стани перевірені на обох платформах, потрібні окремі iOS-скриншоти мапи та Bottom Sheet.
+**Примітки:** iOS-скриншоти в цьому звіті підтверджують лише S01 у двох темах та орієнтаціях; мапа й стани Bottom Sheet підтверджені лише на Android. iOS Landscape отримано на iPhone 16 Pro Simulator з окремою збіркою, якій тимчасово дозволені лише Landscape-орієнтації. Це фактичний рендер застосунку, але не перевірка фізичного повороту чи стандартної конфігурації орієнтацій. Для підтвердження всіх екранів і станів на обох платформах потрібні окремі iOS-скриншоти мапи та Bottom Sheet.
