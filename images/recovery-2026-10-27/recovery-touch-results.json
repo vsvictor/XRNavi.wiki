@@ -1,0 +1,94 @@
+[
+  {
+    "check": "Screen readers remain disabled before ordinary touch walkthrough",
+    "passed": true
+  },
+  {
+    "check": "S41 initial form has deferred errors and disabled action",
+    "passed": true
+  },
+  {
+    "check": "Invalid email displays local error and keeps action disabled",
+    "passed": true
+  },
+  {
+    "check": "Email keyboard is open",
+    "passed": true
+  },
+  {
+    "check": "Valid IME submit stays S41 with honest unavailable message",
+    "passed": true
+  },
+  {
+    "check": "Email survives theme and rotation",
+    "passed": true
+  },
+  {
+    "check": "Header back returns to SignIn without Map",
+    "passed": true
+  },
+  {
+    "check": "Bottom action returns to SignIn",
+    "passed": true
+  },
+  {
+    "check": "Android Back returns to SignIn",
+    "passed": true
+  },
+  {
+    "check": "S42 is explicitly a preview, not email delivery",
+    "passed": true
+  },
+  {
+    "check": "S42 resend explicitly does not send data",
+    "passed": true
+  },
+  {
+    "check": "S42 mail action discloses missing integration",
+    "passed": true
+  },
+  {
+    "check": "S43 starts with both password fields and no errors",
+    "passed": true
+  },
+  {
+    "check": "Keyboard Next reaches confirmation and exact mismatch is visible",
+    "passed": true
+  },
+  {
+    "check": "Only new password visibility changes",
+    "passed": true
+  },
+  {
+    "check": "Confirmation visibility is independently controlled",
+    "passed": true
+  },
+  {
+    "check": "Valid in-memory password state survives theme and rotation",
+    "passed": true
+  },
+  {
+    "check": "S43 submit stays demo and explicitly does not change password",
+    "passed": true
+  },
+  {
+    "check": "S44 does not assert real password change",
+    "passed": true
+  },
+  {
+    "check": "S45 makes no token validation claim",
+    "passed": true
+  },
+  {
+    "check": "New link action returns to S41, not a fictional sent state",
+    "passed": true
+  },
+  {
+    "check": "Returning to S43 has empty secrets and reset visibility",
+    "passed": true
+  },
+  {
+    "check": "Process restart has no authenticated session",
+    "passed": true
+  }
+]

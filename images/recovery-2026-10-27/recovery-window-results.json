@@ -1,0 +1,50 @@
+[
+  {
+    "check": "Reduced-window Light Portrait is actually portrait",
+    "passed": true
+  },
+  {
+    "check": "Long email with keyboard retains full editable value",
+    "passed": true
+  },
+  {
+    "check": "Primary action reachable through scroll with portrait keyboard",
+    "passed": true
+  },
+  {
+    "check": "Long valid local email submit stays honest",
+    "passed": true
+  },
+  {
+    "check": "Reduced-window Dark Portrait is actually portrait",
+    "passed": true
+  },
+  {
+    "check": "Reduced-window Dark Landscape is actually landscape",
+    "passed": true
+  },
+  {
+    "check": "Long email survives reduced-window theme and rotation",
+    "passed": true
+  },
+  {
+    "check": "Landscape keyboard open",
+    "passed": true
+  },
+  {
+    "check": "Primary action reachable by scroll with landscape keyboard",
+    "passed": true
+  },
+  {
+    "check": "Fully visible landscape CTA submits honestly and dismisses keyboard",
+    "passed": true
+  },
+  {
+    "check": "Reduced-window Light Landscape is actually landscape",
+    "passed": true
+  },
+  {
+    "check": "Reduced-window back remains SignIn not Map",
+    "passed": true
+  }
+]

@@ -1,0 +1,740 @@
+{
+  "capturedUtc": "2026-10-27T11:11:54.021755+00:00",
+  "head": "65c92efe2b726d204eae66d69a2d3ed3978a6a6b",
+  "worktreeDirty": true,
+  "scope": "Android/shared sources and build manifests; unrelated untracked files and signing materials excluded",
+  "sourceIndexSha256": "5ce58939995a6bd1caf9c79301b29badba3e906c4e10f0ac16ae22f135676315",
+  "sources": [
+    {
+      "path": "androidApp/build.gradle.kts",
+      "sha256": "6edaed3954e81480c725bbd1d6c68c6fd54ff77fbe95945bed3f0c85caccad07"
+    },
+    {
+      "path": "androidApp/src/main/AndroidManifest.xml",
+      "sha256": "be0ab52ab8ae3486dfea02763a0d3cee3f8fd91a10bd1c0a8e50ca0fe0204a31"
+    },
+    {
+      "path": "androidApp/src/main/kotlin/com/mobilespace/xrnavi/MainActivity.kt",
+      "sha256": "2387248af352e019678d5449685e47d72dd48398e386e905fcfeea02a54d7e90"
+    },
+    {
+      "path": "androidApp/src/main/res/drawable-nodpi/xrnavi_splash_icon.png",
+      "sha256": "a2e73c06835729d4e70f586529ac3a7963bc3eeeb1a10996a14baf035e3a341b"
+    },
+    {
+      "path": "androidApp/src/main/res/drawable-v24/ic_launcher_foreground.xml",
+      "sha256": "01d1a6a6c1234eb7fe270d097eb283d72b9c95ae5118886f1b6573aad280f1f7"
+    },
+    {
+      "path": "androidApp/src/main/res/drawable/ic_launcher_background.xml",
+      "sha256": "8bbfb2b06f73da00618068979faaccfdea6639c62b08c204fe066008e1b19d1f"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "993b38e238eaf485eca875727e0a128293d612a52e20ea8e2ef84a15493bb06e"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "993b38e238eaf485eca875727e0a128293d612a52e20ea8e2ef84a15493bb06e"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "sha256": "5ee6ca2903e3094d64110dee90aea432f9eb9bc747c7e5c134496b8f7feff3b8"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "sha256": "876e35db6919f81d28dbe042d8535414b2b3bb13d1139c16265f652ca5df65ac"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "sha256": "62c4db47abd938c35f4926ea0b7b31b9d6c41bef1ddacb2c7685b5c6ea0890e5"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "sha256": "b9bc0ce206c8715db22eacfbceddff820f9b8a0ef3a519bbb88f7b6e65806d71"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "sha256": "2a5e85ebec8c77c18f5c34d762949674373c7a95de57a8a82ce165c8db8cedbb"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "sha256": "81b31d4cabd3e4358db2d99e6c31474b82ae6379dc06ea0c00267f41da1bd599"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "sha256": "01cec2d4d6cc59f250e4bbfa445042c3a3b9ebf9788b9f34796e85c0af874da4"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "sha256": "bf24682fa050affbc3bdaae15cd5532c13758a5a0e6d5305cfad52ddefc4d571"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "sha256": "b2f8a8d39587eb912f8d217f2160c4ba4e21a60fd7a6f84849c102bcac725975"
+    },
+    {
+      "path": "androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "sha256": "d7ed7010aa67cb843af6df357ff1a74ec1598d2407e4884d12633aa0f11e3a4b"
+    },
+    {
+      "path": "androidApp/src/main/res/values-night/colors.xml",
+      "sha256": "25067482ff2d53d9f09004a8d8f20dbced94ce45d7e4a145638f6ec18de03591"
+    },
+    {
+      "path": "androidApp/src/main/res/values/colors.xml",
+      "sha256": "0f9045e12fcd3e8a9623fdc90839ffd3e739813953bce21311ca000bcba353e4"
+    },
+    {
+      "path": "androidApp/src/main/res/values/strings.xml",
+      "sha256": "35820d516fcf0c6ed590ca9907493d15103975b546aa93bd58cefa2e7463d2fc"
+    },
+    {
+      "path": "androidApp/src/main/res/values/styles.xml",
+      "sha256": "e95a63281f7a9d2398ae41447deba363519beef12d255ce8d11d65370d084479"
+    },
+    {
+      "path": "build.gradle.kts",
+      "sha256": "de352d2fd2e2625510c31b506589dfe245a0d28035882059d3ff029412c0ce6b"
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "af49cca035cc4b4415e1e5d651db485fab4e1c3b6fac11fa0e612b233dde20c7"
+    },
+    {
+      "path": "gradle/libs.versions.toml",
+      "sha256": "f32105b8095338d19f815615cb19ee396b5b2174218bea6b3a78620be137d35d"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "sha256": "4f1eca5805acc194861705e4a99bd097031f62abd3957dc5546476cb64eccf6b"
+    },
+    {
+      "path": "shared/build.gradle.kts",
+      "sha256": "f38b6b4513512d48290c7013d947990f3ceafe9344248f4df03b9ecff1854f4d"
+    },
+    {
+      "path": "shared/src/androidHostTest/kotlin/com/mobilespace/xrnavi/SharedLogicAndroidHostTest.kt",
+      "sha256": "35b58f1ded59d2c81492d8b5ecbff39888c624aed3ca79e71861299b96f2e586"
+    },
+    {
+      "path": "shared/src/androidMain/kotlin/com/mobilespace/xrnavi/Platform.android.kt",
+      "sha256": "1fd26fa1c6b5ff31e5751d0b7eede180d5e4d8c75f1556e9585f47e230422e28"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/brand_mark_ui_kit.png",
+      "sha256": "fc3f5c72e2ddabd9668a8c625ca0cdc9aefcae7e0cd495d4ae66970d400299d5"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/compose-multiplatform.xml",
+      "sha256": "b236686cab2cbd8a1396bfee4d976de07a3d6ceee32f8fac631759bf70d069a4"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_destination_marker_dark.png",
+      "sha256": "8ce56b46d60bb1fdd9aaf22585d7ca6451699e77296bfb99f114c9a07558c716"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_destination_marker_light.png",
+      "sha256": "b183f88fbe5e838b4843ad9b1e3a7fafcf5a79aadaeec51dd6cc6e2c56d302f0"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_destination_pin_dark.png",
+      "sha256": "19353559d6fe071dd657c9f143f0444286dc319a9c43ca17124c68e842d44dad"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_destination_pin_light.png",
+      "sha256": "2c6aea438a7e043ff4b9a43a9f0f9992a6bfa84c37fcb372b15f2626926793e6"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_edit_dark.png",
+      "sha256": "deab82ff819f30bd8baa0e68bb21e6e0b99fd52e3ae03faf86227d3bd06a0b24"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_edit_light.png",
+      "sha256": "974d7689a84b0456f3a597fac7a95696a116d2b397eddaa1e94c707320b47d97"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_layers_dark.png",
+      "sha256": "36310ffeb730bca15f1321a7da57df3f71829b5ab5da070fc974e7e241d38e01"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_layers_light.png",
+      "sha256": "579b36625332ac65954b67fc4d3eda5fbb563426e982abda60070124b7f3d03c"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_locate_dark.png",
+      "sha256": "0767bfda8369c39d37b22ff6e2865667e51af401fe41d7184df038ab3d9d4515"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_locate_light.png",
+      "sha256": "904deef58756ae6313ec7b811a4c0aa474262cb3cb47456fb252d0e0d1cd159a"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_origin_pin_dark.png",
+      "sha256": "0945d635cbd3206ade74fc859431677ba0b7a18f9d30f98179d13788b44ef5f4"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_origin_pin_light.png",
+      "sha256": "2dfba284b25d903b483f782c6619b5b532e4ff9313607b09fba85b205529902e"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_planned_route_dark.png",
+      "sha256": "27b9aaa1c43caa4534a082f168fd156379a43d167a0da7138b32159bb08f52ce"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_planned_route_light.png",
+      "sha256": "8fae1434a63ff321bfb75b496b887cde47b9621dd262abcd80fee6b79155fa8e"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_river_dark.png",
+      "sha256": "75711895f2dae0025cb3cb6203e79516d91767d0629fb23ba80dc21f04f2152c"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_river_light.png",
+      "sha256": "e2ad5e0c674b68f4305355767463629e696f89e0923b03472bacb62737efeff2"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_road_casing_dark.png",
+      "sha256": "c36f4bd145b3772f5f62f7024bc4e178f33c9c7d6452072a9f2f5a1e117bde78"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_road_casing_light.png",
+      "sha256": "a902d0ff5bffa063b8a1a51bc8c2f1a203a3a2593d0d7e5337aabb32357b0ce7"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_road_network_dark.png",
+      "sha256": "450a3eca26ab4c1a9c86d03890f71ca58f5a6dcb5284e43bf22b78674b257d6e"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_road_network_light.png",
+      "sha256": "ce89b28dd8aed05c89b4db5f314e269c6382467c6b5bf7b72245c6c68286ca64"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_route_halo_dark.png",
+      "sha256": "afad53c145efa0e6a6ebe600f428ac56d9c9ce770ece6d5e5b46f08d0ab23231"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_route_halo_light.png",
+      "sha256": "c6599af3e0be439bb8b60ae58fc71e8e87eb651234a07261d804686e632b2012"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_swap_dark.png",
+      "sha256": "6e99a7bf2e491c882880334f229005cb84583eaab338238777f58af00451c33e"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/map_swap_light.png",
+      "sha256": "27fb57bec7767a6db80bd7af265b971acb968bfc8bb3ea3284bed35584d77ae6"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/mustang_hero_dark.jpg",
+      "sha256": "f8676f1aa015671025649959a7ad8d972be2d8f2d716dd052d274577bb77665c"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/mustang_hero_light.jpg",
+      "sha256": "ebedd0987e5b75fb94d4223f3057b73da05ac083fd6d00f930f275d823a79978"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/mustang_thumbnail_dark.jpg",
+      "sha256": "c4a098410cdd1ae9ea932b95bfcace79ed4de70ea16a1c95e3ee2d381abb4b1b"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/mustang_thumbnail_light.jpg",
+      "sha256": "2cd7bd6310211a2dac4394f6d843c38680865302c11155bb19ffb3e273e431b6"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/nav_garage_dark.png",
+      "sha256": "a99fc22785c6a4550de1c6b4cf87ab2ad954fd328bbad9a76158f586d5a14e91"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/nav_garage_light.png",
+      "sha256": "5e8fafa001930d2d55bc8e52c4a3c972ff04904d63ccf521a5482c90ce14cce9"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/nav_map_dark.png",
+      "sha256": "db5aebca2eb2006a99955abf558eb1c590b417a833cb721924f64d41417148bd"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/nav_map_light.png",
+      "sha256": "1a2541595e70c7747f3cbaee8bd727d32223e630233100d70838d4e3e5b314bc"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/nav_profile_dark.png",
+      "sha256": "be519a342db30b4de73fb2cfc67bca56a4d153ae9b0665c06e4099d9e7b0a3c1"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/nav_profile_light.png",
+      "sha256": "4ae3a9d9cc7833de5779bcb6c7d3b9afee779c733bac3391c795f1b8774e8f77"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/nav_settings_dark.png",
+      "sha256": "131bf8ad84e811623da22223fe1c331c9828037e9e5566585bfcd5d9b28e1abb"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/nav_settings_light.png",
+      "sha256": "c9360af77316d2810749c1ea4be9fefc08bd43bfcb9cff60ef0bc9f3ab48aa0a"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/orbit_glyph_dark.png",
+      "sha256": "85f50b18e35d7c4980e95827b265b42e5ec5db6c3fa79d113a3a762b07a63dbf"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/orbit_glyph_light.png",
+      "sha256": "99b2fefaf9c1d4d282634238ca26eebcce7d76cc5a29d1913d94c0d7a65f494d"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/recovery_check.xml",
+      "sha256": "b83549243c9f058a6171c65c2f30032e7af9de084e8084c88a070939b4d93367"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/recovery_link_off.xml",
+      "sha256": "b174bf2d362b640a81ebf240191b0a4bf90cc5dbc295c69955351f30c1ff3c99"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/route_check_dark.png",
+      "sha256": "2474d5b32861ecf33a0489533efbb48fd1c77385dfd5c58fdcd4075fd9dbf1eb"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/route_navigation_dark.png",
+      "sha256": "17e7eb5df26f890d14a8b87629b9083ddf39785aa4260e21528c922d404ddb80"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_car_dark.png",
+      "sha256": "902ec1df13f4e76421e1e00395bd99aec065e37790927b551c44c0a3ce0972d2"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_car_light.png",
+      "sha256": "c9360af77316d2810749c1ea4be9fefc08bd43bfcb9cff60ef0bc9f3ab48aa0a"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_chevron_dark.png",
+      "sha256": "ffd0cf70d5a7cc7abd83f92b78586b2d8121164e6cdd6d442b953061de4c43ef"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_chevron_down_light.png",
+      "sha256": "95b72f912d1cbfa17a649b2d38f3399b39ed6cc3fd9d6ef1155d1d643951d070"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_chevron_light.png",
+      "sha256": "991654ef0bd87dbc352a2e01ee45a3c4597eb436fd18cc6f7f75362422e5527e"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_clear_light.png",
+      "sha256": "8825ff945a6fadb7e1c77a9347d2437b998cc891dd387deb5213faffa33068c3"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_corporate_dark.png",
+      "sha256": "131bf8ad84e811623da22223fe1c331c9828037e9e5566585bfcd5d9b28e1abb"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_corporate_light.png",
+      "sha256": "84d1daed080c98cd06247b132c5e25e5633e7fa59dca5297eb6f306499bd3f69"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_destination_light.png",
+      "sha256": "1a19d016ca73255c32effe08f7ada39eddc45b46d680c6e0bc7b5541f1f08e41"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_origin_dark.png",
+      "sha256": "1bfbaf5f26e1d2b7b90733963c39f60e4072d5f9b18b04913e2a414478467aff"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_origin_light.png",
+      "sha256": "fac9dd33f4ec8deb0a01266b96741ea8177a901bdf166b64ade72bf76bfb90c2"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_personal_light.png",
+      "sha256": "3fd95276529143a4766c5c4f91637f67ac9f6d788f345a278297e1cc42382e15"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_pick_map_dark.png",
+      "sha256": "0f4180db84dd457074e81ad404ed26238e8fa8d103c6a67253d82b83e061be5a"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_pick_map_light.png",
+      "sha256": "96e10291ebad411338e675d7e7d40f1605512e58c40b84058aa7afe6d637243c"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_pin_dark.png",
+      "sha256": "c4b9b5715ae7428c59f4403d1ba7f072b447c55033d5fe6a8f5b92db8cf0aa21"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_pin_light.png",
+      "sha256": "f163f21f1f5cb1596cc2b1fb21843db0ebf9f4acdcda252792e81c7972951714"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_profile_dark.png",
+      "sha256": "3407a39844670cdd729d6ca6dac0ed86ddb46172d557c8e34d0f586c07ade19e"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_profile_light.png",
+      "sha256": "499e3331d78d08e384c84b66c17defa87c330c3428d87c4970487550a9b7382f"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_recent_dark.png",
+      "sha256": "db81b4a9cc2d2f6976895c10ccdc0483ae730841b18b9359522d5224c304b48d"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_recent_light.png",
+      "sha256": "22fd1ca3ee6514822d63e9e2c71f3169487103149ba3464b9ac44639fa2e75fa"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_search_dark.png",
+      "sha256": "bc8aa26e04362b4478ba7efe635759aa85a8311c01ebbb3a744ad1b992829c40"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/search_swap_light.png",
+      "sha256": "27fb57bec7767a6db80bd7af265b971acb968bfc8bb3ea3284bed35584d77ae6"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_apple_dark.png",
+      "sha256": "db15e1e323295275e8e9e6243b17f215eb46160c36cd6e5e7b24766ce0ddbdb5"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_apple_light.png",
+      "sha256": "9aba845f3f21064db690301f4cbd1d65ce68c29b8642613437f2726da318db84"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_arrow_dark.png",
+      "sha256": "01495b7a6eeee7fb7a680bba44755e3dff01fdf2d8c3adcebf4556fc89d03333"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_arrow_light.png",
+      "sha256": "2305620ce0270309bfbc7d3522fce12b949daa14c5d449ed2788593a09791af0"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_building_dark.png",
+      "sha256": "70204bc4fce141a13d7ee67fdc7cfc0eba933b3f209e022ff6eadbb14ec5ddf5"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_building_light.png",
+      "sha256": "dff06c2c2b4693466dd4a085537e54ab9a86641171f501d66c5ae05e505aeaf7"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_eye_off_dark.png",
+      "sha256": "dec170305e6f84b7d9e61d116c9bc9b0c3d6f743a458361f6b6d37e9d650dc0a"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_eye_off_light.png",
+      "sha256": "85d35fbe77516ec6032027729e0cf5e1b7e80032b200d5d01d559d0936bda038"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_google_dark.png",
+      "sha256": "633b11a9ababaacf320eceb9588529c73080f1cf539a5e1933cc6fe7081c4c6a"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_google_light.png",
+      "sha256": "6b9e72ca5dc757a3d97636220d066d57d66c299b219e5483296552c2d1c204cc"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_mail_dark.png",
+      "sha256": "6620916941f8acdd42ab7fe458a465ee5b393cddfdd9693a6c5f37bdba77bf5f"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/sign_in_mail_light.png",
+      "sha256": "e7b4ee460379a5f31d8328ce3358927690207312d2d7f51470022a0f131a28d0"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/vehicle_car_dark.png",
+      "sha256": "cebebd642895eba12817aa99beb0613941f8aff9aada13273c7f325f9c83023c"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/vehicle_car_light.png",
+      "sha256": "5e8fafa001930d2d55bc8e52c4a3c972ff04904d63ccf521a5482c90ce14cce9"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/vehicle_special_dark.png",
+      "sha256": "ab9ac666a1cf869f8fafe3fa4584dc627bf2f76120b37a96e5cd4ad268e8314f"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/vehicle_special_light.png",
+      "sha256": "ab9ac666a1cf869f8fafe3fa4584dc627bf2f76120b37a96e5cd4ad268e8314f"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/vehicle_truck_dark.png",
+      "sha256": "150f3aa03f16dc42d0ebc3fb287d54eac0279828367b4b2014a757e16abe77a1"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/drawable/vehicle_truck_light.png",
+      "sha256": "150f3aa03f16dc42d0ebc3fb287d54eac0279828367b4b2014a757e16abe77a1"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/font/inter_variable.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/font/roboto_condensed_variable.ttf",
+      "sha256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0"
+    },
+    {
+      "path": "shared/src/commonMain/composeResources/font/space_grotesk_variable.ttf",
+      "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72"
+    },
+    {
+      "path": "shared/src/commonMain/font-licenses/OFL-Inter.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "path": "shared/src/commonMain/font-licenses/OFL-RobotoCondensed.txt",
+      "sha256": "0e4cc6ece88573545be2ed25835363662a6182ba4a4c1b5c8feda52add30e8a6"
+    },
+    {
+      "path": "shared/src/commonMain/font-licenses/OFL-SpaceGrotesk.txt",
+      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/App.kt",
+      "sha256": "093564c4f0bd3b63b0a60d32408add917da01ff0ac1199e78ca9db2a993322e2"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/AuthFormInput.kt",
+      "sha256": "65b77d211eafc60844abbab1f19716ce65db95140a07e6303f6d813f844d3170"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/AuthValidation.kt",
+      "sha256": "bf389598be04e1389fa0862f1681e3109819ab218c6ac281e2da3f43d3959961"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/Greeting.kt",
+      "sha256": "6425c187b79f3251ea04025bee34ba099b92a1bd6e56a48da86fd0e862c79c66"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/GreetingUtil.kt",
+      "sha256": "33abbf2932e264c6b907428e599263f754c48879eedd8e482bceed0f1c54e2aa"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/MapUiState.kt",
+      "sha256": "c21b2b3285ceb7e5af41625f3772ef29ef105c1e1b613532f5d6afa6d8e9b1c2"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/Platform.kt",
+      "sha256": "e35fca1652da7bb41353a1894edfa155daaa594282e9bcf36f777e47e7222186"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/RecoveryScreen.kt",
+      "sha256": "2bb6f47842e301ee6de1e46d46a8d3361222aa6495054edeadd1e9a9e1c4a5be"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/RecoveryViewModel.kt",
+      "sha256": "e6bbb104f951ffae21c8c1984ec3f6256538d2b00dc41b04b2607ca406fd5fb7"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/RegistrationScreen.kt",
+      "sha256": "7491aa499b35ce654f62836bd19966bc6956defe609045a415465c4efcec94da"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/RegistrationViewModel.kt",
+      "sha256": "1d0816b41f3aade9e4b6b2f605d83a3826d404971a6190a89bc73d8d8cc1dcd1"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/SignInViewModel.kt",
+      "sha256": "2166e059b44fd41cb1584d2e38aed8177eb5ee90b7e2d7d2705b31170d5fd93c"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/XrnaviFonts.kt",
+      "sha256": "a081cef43a96ed18906302b6ba73e99958f936258edcf42426bdc055e2479d81"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/XrnaviScreens.kt",
+      "sha256": "b1b1b2648d4a2336362bdf0ac0ec3b1f6816ffa18d2de53196a16801ded0ba5e"
+    },
+    {
+      "path": "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/XrnaviTheme.kt",
+      "sha256": "49a3e98d7bb102737d79e1a9cf19491090ca8cc86e848171a0db707d027679d7"
+    },
+    {
+      "path": "shared/src/commonTest/kotlin/com/mobilespace/xrnavi/RecoveryViewModelTest.kt",
+      "sha256": "d1460396eca11448e51503da0c212059629f94aa6ba8c85152c4e12f1466597e"
+    },
+    {
+      "path": "shared/src/commonTest/kotlin/com/mobilespace/xrnavi/RegistrationViewModelTest.kt",
+      "sha256": "1b1a95fae1b4c4815b0eb3be882240a8e999e8f8490fa35fc7672aa78c39ec3f"
+    },
+    {
+      "path": "shared/src/commonTest/kotlin/com/mobilespace/xrnavi/SharedCommonTest.kt",
+      "sha256": "91d883f755dc369fbd23e35a1326eb065594d3c27be21f9c9e21ee96861651c2"
+    },
+    {
+      "path": "shared/src/iosMain/kotlin/com/mobilespace/xrnavi/MainViewController.kt",
+      "sha256": "95d1d6bc2a902bb5f558a2f9a73a99d5cab69d860b59c7ce255c2476a271cae8"
+    },
+    {
+      "path": "shared/src/iosMain/kotlin/com/mobilespace/xrnavi/Platform.ios.kt",
+      "sha256": "e701b727f267d6ef269755ace15d3750bbe0ea0bfd9738af53efbcff7e3377fe"
+    },
+    {
+      "path": "shared/src/iosTest/kotlin/com/mobilespace/xrnavi/SharedLogicIOSTest.kt",
+      "sha256": "b3c882c448d5df4a508b29c25dd87ccc9c285afed81bebea3732e9966933d92e"
+    }
+  ],
+  "apk": {
+    "path": "androidApp/build/outputs/apk/debug/androidApp-debug.apk",
+    "sha256": "8743f0a2daad1db158606ecc07b383512a06fc439d9f3ed86f5c0722d191fa76"
+  },
+  "iosCommonKlib": {
+    "path": "shared/build/classes/kotlin/iosSimulatorArm64/main/klib/shared",
+    "kind": "directory; SHA-256 of sorted per-file SHA256/path index, not an installed iOS app",
+    "indexSha256": "eee1f4fd058087466319b506097db0b6cef2ad25f837ab83f775e0b9ed860614",
+    "files": [
+      {
+        "path": "default/ir/bodies.knb",
+        "sha256": "1890c447b3edbc184a929ba26eed4468e4533becd38371230d5515e0c8de3965"
+      },
+      {
+        "path": "default/ir/debugInfo.knd",
+        "sha256": "f9654504e5e9a53198711f02ac535c5094a9aa06cc9c3a3c9d38e3c64797d5f0"
+      },
+      {
+        "path": "default/ir/fileEntries.knf",
+        "sha256": "fa32798643768d5f86906883b44e56a18c2925c56494b25a7afe831bb0cbb17c"
+      },
+      {
+        "path": "default/ir/files.knf",
+        "sha256": "afb79c1650d25c65c82f47591062007455c3218a19c8e5524c06b380d3d34fda"
+      },
+      {
+        "path": "default/ir/irDeclarations.knd",
+        "sha256": "3d3ba8b7860fddef9d5c8167d2c2a9cbe554334edb1b07e0dde75cc29140c843"
+      },
+      {
+        "path": "default/ir/signatures.knt",
+        "sha256": "3a81b725c57ac54c5abf41731b93408d233d1489ead205d93eae2449e3f515fc"
+      },
+      {
+        "path": "default/ir/strings.knt",
+        "sha256": "6c1262de3c5c2c4b433a70c64d9bcc9a1a36de88b1d1aa498151aa4e75daf412"
+      },
+      {
+        "path": "default/ir/types.knt",
+        "sha256": "01b6b905fa850ebb5e764023c0fd5f3089385f255c60ae863d1aebfc0ef86d3f"
+      },
+      {
+        "path": "default/ir_inlinable_functions/bodies.knb",
+        "sha256": "91f06235671ba18eb5f8270590be31f5ae3797ee3fdedbbaa00b29fd2ec6caf2"
+      },
+      {
+        "path": "default/ir_inlinable_functions/debugInfo.knd",
+        "sha256": "91f06235671ba18eb5f8270590be31f5ae3797ee3fdedbbaa00b29fd2ec6caf2"
+      },
+      {
+        "path": "default/ir_inlinable_functions/fileEntries.knf",
+        "sha256": "91f06235671ba18eb5f8270590be31f5ae3797ee3fdedbbaa00b29fd2ec6caf2"
+      },
+      {
+        "path": "default/ir_inlinable_functions/files.knf",
+        "sha256": "0f12c2f818e12fcc640fc71a4a8365bac4b6ab28971b56da08fdf562535c0f48"
+      },
+      {
+        "path": "default/ir_inlinable_functions/irDeclarations.knd",
+        "sha256": "91f06235671ba18eb5f8270590be31f5ae3797ee3fdedbbaa00b29fd2ec6caf2"
+      },
+      {
+        "path": "default/ir_inlinable_functions/signatures.knt",
+        "sha256": "91f06235671ba18eb5f8270590be31f5ae3797ee3fdedbbaa00b29fd2ec6caf2"
+      },
+      {
+        "path": "default/ir_inlinable_functions/strings.knt",
+        "sha256": "3d87fcf14c927b3ba6539fc4d59647ed14b4d9ca3ba9e03752797ae7c08d9ba0"
+      },
+      {
+        "path": "default/ir_inlinable_functions/types.knt",
+        "sha256": "91f06235671ba18eb5f8270590be31f5ae3797ee3fdedbbaa00b29fd2ec6caf2"
+      },
+      {
+        "path": "default/linkdata/module",
+        "sha256": "75f605a0773ca95895049595cd771a2a8c5b9774c82b496aafa4cdb28f5ba738"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/00_xrnavi.knm",
+        "sha256": "38ca6c16cd11b1cc09389fb2edfc6d65e4ce6fb8c67546729a0e820664a1e38a"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/01_xrnavi.knm",
+        "sha256": "ed2d57f7fc60678634352b002eb2876db1717d0c876ba9b895ab491fbade42b8"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/02_xrnavi.knm",
+        "sha256": "9b0bfc68099901e874923c0c19f662621482f2ada4a8d099ba8908b8d5c0dab6"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/03_xrnavi.knm",
+        "sha256": "33dcde17cde7b0f269a42b6998cc50053118ea248f4d3ed1186b4a8718b546e1"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/04_xrnavi.knm",
+        "sha256": "cb8f6005e08e3f53a5360b1fa31efad8978a8da41ee7f900fdbc914716251423"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/05_xrnavi.knm",
+        "sha256": "ae186bc0ae1235584c54abe06fe27cf1240df0e2be9f1703acba3190e65cd316"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/06_xrnavi.knm",
+        "sha256": "590ac16bdedbefc1b8ce167f2fd2cac37725562a82d55274d42294f0fde77006"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/07_xrnavi.knm",
+        "sha256": "6d0d95dcdd1da0803c28765b8122145b32b75baddd1f1426a8488c9639f9a7ad"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/08_xrnavi.knm",
+        "sha256": "4349d8e3bd7691364e5eb9752f9924a9548266ce503b183cc751d8e4ff61d4ed"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/09_xrnavi.knm",
+        "sha256": "2d8b900d25b0937a79c51dedfefad69dc5947ed3ed85b8daeb14cb087d2484d0"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/10_xrnavi.knm",
+        "sha256": "3a682936d2d1b2f0cc64df902e032cfaa340c6fa0b88a47f79efabec17268351"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/11_xrnavi.knm",
+        "sha256": "c8432d98125a6685e4a8036fa138c7cf603a4a3f6ec0e1758209d6818973c84c"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/12_xrnavi.knm",
+        "sha256": "7224275abd3d67e328537f627d22bce51271a07b1e6600b0f8d183cbdf42e40a"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/13_xrnavi.knm",
+        "sha256": "e815889f22c79622d8df61dac7150e1fe678917091083d7f5ce1128a5ce9be58"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/14_xrnavi.knm",
+        "sha256": "31032eff06ddeb8c7af6af58cc3f8f778fdc63a0911164abe806cd91dad27067"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/15_xrnavi.knm",
+        "sha256": "3ff01d2256cf4c3e95e446349a250a823a1b012159cf06b3a16342079c6a68f2"
+      },
+      {
+        "path": "default/linkdata/package_com.mobilespace.xrnavi/16_xrnavi.knm",
+        "sha256": "1a70551c102c294da74051698673f6676c501c151f7846aa8126fd1922cdfb4d"
+      },
+      {
+        "path": "default/linkdata/package_xrnavi.shared.generated.resources/0_resources.knm",
+        "sha256": "3d5e8629f2975afc2851b0292c075263607341529d13d803aa04c100dbafc73f"
+      },
+      {
+        "path": "default/linkdata/package_xrnavi.shared.generated.resources/1_resources.knm",
+        "sha256": "766cfade8a7dd55d64ec943ec0adbaec2ec24c638d119697aae5bb62cc4b8a29"
+      },
+      {
+        "path": "default/linkdata/package_xrnavi.shared.generated.resources/2_resources.knm",
+        "sha256": "ecb10704e68e955b6d91051a23d5b47747dd99cdf9a006fc4cb32a5838493b7a"
+      },
+      {
+        "path": "default/linkdata/package_xrnavi.shared.generated.resources/3_resources.knm",
+        "sha256": "53bb5354f4599121429d1b6111f43997c43b1ac0ece5714666b847c2a5089639"
+      },
+      {
+        "path": "default/linkdata/package_xrnavi.shared.generated.resources/4_resources.knm",
+        "sha256": "c3f4543c7fffacf5c52c8e15cf759f105a89745190a83c71ca779a915c98f1f3"
+      },
+      {
+        "path": "default/manifest",
+        "sha256": "089eb6381e514f125eae8f3c10b2bfa51d7d8fda073c1c9db25f33371764a73e"
+      }
+    ]
+  }
+}

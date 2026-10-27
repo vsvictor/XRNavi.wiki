@@ -1,0 +1,79 @@
+[
+  {
+    "name": "com.mobilespace.xrnavi.RecoveryViewModelTest",
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xmlSha256": "e6426a05441a69ac2be6bdc78347c91a995b2151ef6cd5f97064c64ae83975da",
+    "cases": [
+      "resendAndOpenMailDoNotPretendToSendOrChangeStage",
+      "validSubmitNeverTransitionsToCheckEmailEvenInDebug",
+      "visibilityControlsAreIndependent",
+      "leavingNewPasswordForAnyPreviewClearsSecretsAndVisibility",
+      "productionCannotOpenDemoStagesOrAcceptNewSecrets",
+      "emailErrorAppearsAfterBlurOrEditing",
+      "returningToRequestPreservesEmailButClearsSecrets",
+      "invalidSubmitStaysOnRequestWithoutClaimingDelivery",
+      "confirmationMustMatchExactlyAndTracksChanges",
+      "passwordPolicyIsOnlyEightCharactersWithoutNormalization",
+      "newPasswordErrorsAreDeferred",
+      "debugStagesAreExplicitSelectionNotAutomaticFlow",
+      "initialRequestHasNoPrematureErrors",
+      "cancelAndLifetimeEndClearSecrets",
+      "validResetClearsSecretsWithoutChangingPasswordOrStage"
+    ]
+  },
+  {
+    "name": "com.mobilespace.xrnavi.RegistrationViewModelTest",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xmlSha256": "838f9e6990e2156e419520be99715c5f3eee8dc33b09d0db0a288b24b649f92d",
+    "cases": [
+      "nameAndEmailHaveBasicLocalValidation",
+      "passwordVisibilityIsIndependent",
+      "cancellingClearsTheScenarioAndNewInstanceCannotRestoreSecrets",
+      "confirmationMustMatchExactlyAndTracksPasswordEdits",
+      "localSubmitOnlyReportsUnavailableAndClearsSecrets",
+      "consentIsRequiredInBothMembershipModes",
+      "invalidSubmitDoesNotClaimSuccess",
+      "passwordRequiresOnlyEightCharactersAndIsNeverTrimmed",
+      "emptyFormIsDisabledWithoutPrematureErrors",
+      "endingTheViewModelLifetimeClearsSecrets"
+    ]
+  },
+  {
+    "name": "com.mobilespace.xrnavi.SharedCommonTest",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xmlSha256": "3449e5d736d21451702f5a22cc501e065507d16bf5e0c03698c60784a7cfc8fb",
+    "cases": [
+      "sheetLevelControlsMoveBetweenAdjacentAnchors",
+      "restoredSearchRetainsTargetQueryAndConfirmedAddresses",
+      "switchingAndCancellingSearchPreserveBothConfirmedAddresses",
+      "changingSearchTargetClearsThePreviousTargetQuery",
+      "routePreviewRequiresBothAddressesAndAnAvailableVehicleProfile",
+      "openingOriginOverridesTheDefaultDestinationAndSelectionUsesTheActiveTarget",
+      "sheetAnchorsReserveAttributionAndFitExpandedTextScale",
+      "categoriesDoNotSilentlySelectAnotherVehicle",
+      "locationStatesNeverTreatPermissionAsFreshPosition",
+      "unavailableVehicleClassDoesNotClaimMustangAsSelected",
+      "startupUsesMapOnlyForConfiguredSession"
+    ]
+  },
+  {
+    "name": "com.mobilespace.xrnavi.SharedLogicAndroidHostTest",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xmlSha256": "3f5372914a267e6a717b474fe64ee6a8c0314230f0363a462f793d4069ff2ebe",
+    "cases": [
+      "example"
+    ]
+  }
+]

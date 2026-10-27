@@ -1,0 +1,182 @@
+{
+  "buildId": "recovery-ui-2026-10-27-8743f0a2",
+  "device": "Samsung SM-X135F / Android 16 / X135FXXS5BZI3",
+  "fontScale": 1.0,
+  "readers": "TalkBack disabled; no reader evaluation",
+  "nativeWindowPx": [
+    800,
+    1340
+  ],
+  "reducedWindowPx": [
+    480,
+    1040
+  ],
+  "reducedWindowIsPhysicalPhone": false,
+  "visibility": "Published wiki evidence; original local logs/scripts are not included",
+  "files": [
+    {
+      "file": "recovery-invalid-email.png",
+      "sha256": "9aec58d64317eb414044b121cab8e3a0c385a2343ada4c7863e8732c0a3266c7",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:09:54.644123+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-invalid-email.png"
+    },
+    {
+      "file": "recovery-local-submit-unavailable.png",
+      "sha256": "8c32755e49b24a3a4ea50567b465989eea236f369511a836ffe402b7423e7e9b",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:10:07.053983+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-local-submit-unavailable.png"
+    },
+    {
+      "file": "recovery-s42-demo.png",
+      "sha256": "998eb32209d1fb484f4965b8aab036580fb0ec3daa6bb58ed1f3dea78bd48590",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:11:12.041684+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-s42-demo.png"
+    },
+    {
+      "file": "recovery-s43-masked-valid.png",
+      "sha256": "6dd299f64d6179cc5b3f95620432219e9a4d385d71a9e1d148e0c2faa311a649",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:12:25.991848+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-s43-masked-valid.png"
+    },
+    {
+      "file": "recovery-s43-submit-unavailable.png",
+      "sha256": "0d85e4a182ea7c2894acbcae4d6b87a3931b492f2c16d5c6e9b1fe19bc13d6aa",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:12:34.075460+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-s43-submit-unavailable.png"
+    },
+    {
+      "file": "recovery-s44-demo.png",
+      "sha256": "63bd26b1c1eea575e2670920ec085eabef1eea17a17e4bdbf4abdb3175479a8a",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:12:46.107904+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-s44-demo.png"
+    },
+    {
+      "file": "recovery-s45-demo.png",
+      "sha256": "8863d9fcde090c127b586a31e181dba52168a28e7fc78563e5a4f0180ab723eb",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:12:57.933700+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-s45-demo.png"
+    },
+    {
+      "file": "recovery-tablet-landscape-dark.png",
+      "sha256": "485518e4ae587104e3a0cb2ef57b8c07f8a3afda75f017982e2bb8cb28b30cac",
+      "widthPx": 1340,
+      "heightPx": 800,
+      "capturedUtc": "2026-10-27T11:10:17.711935+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-tablet-landscape-dark.png"
+    },
+    {
+      "file": "recovery-tablet-landscape-light.png",
+      "sha256": "4edd6f5aef5d5cd7ef5b0a33eeaee72700a0323abb0e4ea1b91fa6a46304bd07",
+      "widthPx": 1340,
+      "heightPx": 800,
+      "capturedUtc": "2026-10-27T11:10:21.043313+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-tablet-landscape-light.png"
+    },
+    {
+      "file": "recovery-tablet-portrait-dark.png",
+      "sha256": "966e3d7cdabf4edde27500f12a24ae394a613b27007d44b27bacfc517e02460c",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:10:29.211694+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-tablet-portrait-dark.png"
+    },
+    {
+      "file": "recovery-tablet-portrait-keyboard.png",
+      "sha256": "330cd7b4f8d63eebf7fecf7e09f8c0f63e72a0a4639cde0c993018848af1da00",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:10:01.459955+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-tablet-portrait-keyboard.png"
+    },
+    {
+      "file": "recovery-tablet-portrait-light.png",
+      "sha256": "2c77ed2a08a2844276cbcceaf8e86cc590de15f5fabb4d9abe197fbc50877304",
+      "widthPx": 800,
+      "heightPx": 1340,
+      "capturedUtc": "2026-10-27T11:09:43.684067+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-tablet-portrait-light.png"
+    },
+    {
+      "file": "recovery-window-landscape-dark.png",
+      "sha256": "833c4c518684953c74136eb9515cef5845e5267e27356b1859de8da68aaa7b26",
+      "widthPx": 1040,
+      "heightPx": 480,
+      "capturedUtc": "2026-10-27T11:14:11.977186+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-window-landscape-dark.png"
+    },
+    {
+      "file": "recovery-window-landscape-keyboard.png",
+      "sha256": "cc6a644c0260b4f476603f71238223d350b95b36df42d93f56a797313c8b5d4b",
+      "widthPx": 1040,
+      "heightPx": 480,
+      "capturedUtc": "2026-10-27T11:14:34.966283+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-window-landscape-keyboard.png"
+    },
+    {
+      "file": "recovery-window-landscape-light.png",
+      "sha256": "548a9201129c368d98028467ea9d169c2a7130e8507efececb1d90a68ece1bef",
+      "widthPx": 1040,
+      "heightPx": 480,
+      "capturedUtc": "2026-10-27T11:14:47.966774+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-window-landscape-light.png"
+    },
+    {
+      "file": "recovery-window-portrait-dark.png",
+      "sha256": "37112de9aa013c83526339e37cebc8f55625100c16ddb0e03bb094b14dec36be",
+      "widthPx": 480,
+      "heightPx": 1040,
+      "capturedUtc": "2026-10-27T11:14:10.034658+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-window-portrait-dark.png"
+    },
+    {
+      "file": "recovery-window-portrait-keyboard.png",
+      "sha256": "5cb884d81a6710ce072fdb6638ce88438a2f58896d960a826b0773ecec4db1a0",
+      "widthPx": 480,
+      "heightPx": 1040,
+      "capturedUtc": "2026-10-27T11:13:59.575122+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-window-portrait-keyboard.png"
+    },
+    {
+      "file": "recovery-window-portrait-light.png",
+      "sha256": "94375676e394bf4039112890b78b249a62549b027d71c94a43357650b5f482e4",
+      "widthPx": 480,
+      "heightPx": 1040,
+      "capturedUtc": "2026-10-27T11:13:40.269553+00:00",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-window-portrait-light.png"
+    },
+    {
+      "file": "recovery-build-fingerprint.json",
+      "sha256": "ef1ec1a550255afa656b7074d161223b6e7e7907b2cd0f4685e1a8d8f701ca51",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-build-fingerprint.json"
+    },
+    {
+      "file": "recovery-host-test-results.json",
+      "sha256": "fc5adcd4d5adae8e57e9c111b15ed968d7c0fc8030b60abe36b140e353e3f1f6",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-host-test-results.json"
+    },
+    {
+      "file": "recovery-touch-results.json",
+      "sha256": "567405a3e9f3d7e70c22d4455faa4cb87c77e7995787dbb00b8a79c82d511532",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-touch-results.json"
+    },
+    {
+      "file": "recovery-window-results.json",
+      "sha256": "053717134da34b069cfd1c6dad120a5547ce4aa999c277f467f7bbf34e1456ce",
+      "url": "https://raw.githubusercontent.com/wiki/vsvictor/XRNavi/images/recovery-2026-10-27/recovery-window-results.json"
+    }
+  ]
+}
