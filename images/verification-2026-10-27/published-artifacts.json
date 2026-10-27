@@ -1,0 +1,224 @@
+{
+  "date": "2026-10-27",
+  "source_head": "65c92efe2b726d204eae66d69a2d3ed3978a6a6b",
+  "source_worktree_dirty": true,
+  "builds": {
+    "iphone": {
+      "udid": "8992DB2C-06C1-4390-BC70-0DE9C25F4571",
+      "hashes": {
+        "XRNavi": "0d0fae9837cdde5840b626c27a374ebfd3e3e12d4c8c9fd360cfe69f93bda8f5",
+        "XRNavi.debug.dylib": "5676f669bb1e3438836425a9088da140ef3d353f95f97c8c1e624d13407929ab",
+        "Assets.car": "09e9dd940b87a3454e83102540dab4929a6dd9bbe370bbf32516e89b3b10359f"
+      },
+      "launch_config": {
+        "UILaunchStoryboardName": "LaunchScreen",
+        "UILaunchScreen": {},
+        "DTXcodeBuild": "27A9275",
+        "CFBundleVersion": "1"
+      }
+    },
+    "ipad": {
+      "udid": "04BC567C-CF69-493D-A789-875CD34FD881",
+      "hashes": {
+        "XRNavi": "0d0fae9837cdde5840b626c27a374ebfd3e3e12d4c8c9fd360cfe69f93bda8f5",
+        "XRNavi.debug.dylib": "5676f669bb1e3438836425a9088da140ef3d353f95f97c8c1e624d13407929ab",
+        "Assets.car": "09e9dd940b87a3454e83102540dab4929a6dd9bbe370bbf32516e89b3b10359f"
+      },
+      "launch_config": {
+        "UILaunchStoryboardName": "LaunchScreen",
+        "UILaunchScreen": {},
+        "DTXcodeBuild": "27A9275",
+        "CFBundleVersion": "1"
+      }
+    }
+  },
+  "cold_launches": [
+    {
+      "device": "8992DB2C-06C1-4390-BC70-0DE9C25F4571",
+      "bundle": "com.mobilespace.xrnavi.XRNaviX9VB8434PD",
+      "name": "retry-iphone-light-cold",
+      "launch_utc": "2026-10-27T06:26:49.200215+00:00",
+      "launch_result": "com.mobilespace.xrnavi.XRNaviX9VB8434PD: 23569",
+      "video_sha256": "a6d1f37f1809bddf3deb9d3bdd98ce0c68752ddb092517d8c6e53bab9b271af9",
+      "theme": "light",
+      "text_size": "large",
+      "recording_ready_before_launch": true,
+      "orientation": "portrait",
+      "os": "iOS 18.6 (22G86)",
+      "panel": "N/A: SpringBoard to SignIn"
+    },
+    {
+      "device": "8992DB2C-06C1-4390-BC70-0DE9C25F4571",
+      "bundle": "com.mobilespace.xrnavi.XRNaviX9VB8434PD",
+      "name": "retry-iphone-dark-cold",
+      "launch_utc": "2026-10-27T06:26:55.408721+00:00",
+      "launch_result": "com.mobilespace.xrnavi.XRNaviX9VB8434PD: 23650",
+      "video_sha256": "31dd8b103b68f388906b36cff0710f087553eda785c3c7fb26a014e184cabd5a",
+      "theme": "dark",
+      "text_size": "large",
+      "recording_ready_before_launch": true,
+      "orientation": "portrait",
+      "os": "iOS 18.6 (22G86)",
+      "panel": "N/A: SpringBoard to SignIn"
+    },
+    {
+      "device": "04BC567C-CF69-493D-A789-875CD34FD881",
+      "bundle": "com.mobilespace.xrnavi.XRNaviX9VB8434PD",
+      "name": "retry-ipad-light-cold",
+      "launch_utc": "2026-10-27T06:27:02.704776+00:00",
+      "launch_result": "com.mobilespace.xrnavi.XRNaviX9VB8434PD: 23732",
+      "video_sha256": "3c9b75a7374c3277192089486d38f884b6bc5033a3b72a811e107b7f42749435",
+      "theme": "light",
+      "text_size": "large",
+      "recording_ready_before_launch": true,
+      "orientation": "portrait",
+      "os": "iOS 18.6 (22G86)",
+      "panel": "N/A: SpringBoard to SignIn"
+    },
+    {
+      "device": "04BC567C-CF69-493D-A789-875CD34FD881",
+      "bundle": "com.mobilespace.xrnavi.XRNaviX9VB8434PD",
+      "name": "retry-ipad-dark-cold",
+      "launch_utc": "2026-10-27T06:27:10.991961+00:00",
+      "launch_result": "com.mobilespace.xrnavi.XRNaviX9VB8434PD: 23816",
+      "video_sha256": "60f77b92b41bead8e0b4c9dbe0b174670c5357da818a4f06788e11964fa85e7e",
+      "theme": "dark",
+      "text_size": "large",
+      "recording_ready_before_launch": true,
+      "orientation": "portrait",
+      "os": "iOS 18.6 (22G86)",
+      "panel": "N/A: SpringBoard to SignIn"
+    }
+  ],
+  "files": {
+    "retry-ipad-dark-cold-contact.png": {
+      "sha256": "148e992247f0edcf5c95738757226d43ab47a706a2d21824a8c26a1f27070c89",
+      "bytes": 273786
+    },
+    "retry-ipad-dark-cold.mp4": {
+      "sha256": "60f77b92b41bead8e0b4c9dbe0b174670c5357da818a4f06788e11964fa85e7e",
+      "bytes": 1748563
+    },
+    "retry-ipad-light-cold-contact.png": {
+      "sha256": "6c5ed69f422a6a8bd9cb96fb15785b514438d65838cf3e0ac2abbac9004c0040",
+      "bytes": 250202
+    },
+    "retry-ipad-light-cold.mp4": {
+      "sha256": "3c9b75a7374c3277192089486d38f884b6bc5033a3b72a811e107b7f42749435",
+      "bytes": 1989644
+    },
+    "retry-iphone-dark-cold-contact.png": {
+      "sha256": "61edfc412ea5b1215207d55eaecfe9540c03f06f8a1d4711046db871d2123159",
+      "bytes": 415409
+    },
+    "retry-iphone-dark-cold.mp4": {
+      "sha256": "31dd8b103b68f388906b36cff0710f087553eda785c3c7fb26a014e184cabd5a",
+      "bytes": 1659847
+    },
+    "retry-iphone-light-cold-contact.png": {
+      "sha256": "d481d98997917e56945655515459b48107425f72edff003fa6a32b460c8ac7a0",
+      "bytes": 394571
+    },
+    "retry-iphone-light-cold.mp4": {
+      "sha256": "a6d1f37f1809bddf3deb9d3bdd98ce0c68752ddb092517d8c6e53bab9b271af9",
+      "bytes": 2121287
+    },
+    "retry-linkersigned-precode.png": {
+      "sha256": "aec8e5850ae79d15c136ee4fb2ed067903d2c666aa6b1418727d5db3f0084ac4",
+      "bytes": 73823
+    },
+    "retry-paired-linkersigned-first-contact.png": {
+      "sha256": "57c15955d2c1eeb221be90f3bb036438d0dc3d63da8a1c8174563c0175bbd5c5",
+      "bytes": 326558
+    },
+    "retry-paired-linkersigned-first.mp4": {
+      "sha256": "cb8f7f62974a52cc7d03bbb924506757f4cb8ea2ea4008e5224d65061297be43",
+      "bytes": 1871088
+    },
+    "retry-paired-sealed-first-contact.png": {
+      "sha256": "5f0663727062494461c5b50c048e82119da8ab486367ef0d02e0815bafa02f41",
+      "bytes": 355316
+    },
+    "retry-paired-sealed-first.mp4": {
+      "sha256": "80c7de75a5e6c2beb666ceb02e86f685599af5f134eb55920dc3bc9d08cffa9f",
+      "bytes": 1734908
+    },
+    "retry-same-id-sealed-precode.png": {
+      "sha256": "7f94df2e22ea73526b8b756146abe0eb24012b63cf242fe357ece995e03cc40b",
+      "bytes": 119501
+    }
+  },
+  "frame_analysis": {
+    "retry-ipad-dark-cold.mp4": {
+      "frames": 74,
+      "black_center_frames": 0,
+      "black_pts": []
+    },
+    "retry-ipad-light-cold.mp4": {
+      "frames": 70,
+      "black_center_frames": 0,
+      "black_pts": []
+    },
+    "retry-iphone-dark-cold.mp4": {
+      "frames": 49,
+      "black_center_frames": 0,
+      "black_pts": []
+    },
+    "retry-iphone-light-cold.mp4": {
+      "frames": 85,
+      "black_center_frames": 0,
+      "black_pts": []
+    },
+    "retry-paired-linkersigned-first.mp4": {
+      "frames": 89,
+      "black_center_frames": 39,
+      "black_pts": [
+        0.428333,
+        0.445,
+        0.46,
+        0.476667,
+        0.481667,
+        0.49,
+        0.511667,
+        0.526667,
+        0.545,
+        0.561667,
+        0.578333,
+        0.595,
+        0.61,
+        0.626667,
+        0.645,
+        0.66,
+        0.676667,
+        0.695,
+        0.713333,
+        0.726667,
+        0.745,
+        0.76,
+        0.776667,
+        0.795,
+        0.81,
+        0.83,
+        0.841667,
+        0.861667,
+        0.876667,
+        0.893333,
+        0.911667,
+        0.928333,
+        0.943333,
+        0.96,
+        0.976667,
+        0.98,
+        0.981667,
+        0.985,
+        1.541667
+      ]
+    },
+    "retry-paired-sealed-first.mp4": {
+      "frames": 80,
+      "black_center_frames": 0,
+      "black_pts": []
+    }
+  },
+  "scope": "Published launch evidence only; not X9 physical signing or completed acoustic verification."
+}
