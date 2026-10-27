@@ -1,0 +1,43 @@
+{
+  "source_head": "65c92efe2b726d204eae66d69a2d3ed3978a6a6b",
+  "worktree_dirty": true,
+  "tracked_source_diff_sha256": "959f45227b9aa84f133765bb969789243517d2d3dc7d1f0b8847e72296d099d9",
+  "files": {
+    "androidApp/build/outputs/apk/debug/androidApp-debug.apk": {
+      "sha256": "0cc6206433f74c10cab1d51a9c08c5c5b7889009d6e677b77fda756b15130446",
+      "bytes": 33995771
+    },
+    "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/RegistrationViewModel.kt": {
+      "sha256": "475e0193dc3bb3e56c227e3e38aecb8453cb3ee8ce99f3fe92c729b7bdc06884",
+      "bytes": 4657
+    },
+    "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/RegistrationScreen.kt": {
+      "sha256": "06614bfa326fb64febb9061aebd97403b4b1271dc76eae71bfe046b96223bbe4",
+      "bytes": 16914
+    },
+    "shared/src/commonTest/kotlin/com/mobilespace/xrnavi/RegistrationViewModelTest.kt": {
+      "sha256": "1b1a95fae1b4c4815b0eb3be882240a8e999e8f8490fa35fc7672aa78c39ec3f",
+      "bytes": 5515
+    },
+    "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/App.kt": {
+      "sha256": "4a1d2cf1cd75f63b77c5832b039f07ad711af2b64ebb6eb96d35ce1b4e127897",
+      "bytes": 13861
+    },
+    "shared/src/commonMain/kotlin/com/mobilespace/xrnavi/XrnaviScreens.kt": {
+      "sha256": "591810e391eda159b4b59e3a1c4a2a7e1b81ca30d8b54ce78463c792dec5e9c8",
+      "bytes": 89560
+    },
+    "shared/src/androidMain/kotlin/com/mobilespace/xrnavi/Platform.android.kt": {
+      "sha256": "3648b5785ea53496e4dc0c44988b7b54e7db66bd761265c5ea61bb732eb31445",
+      "bytes": 418
+    },
+    "shared/src/iosMain/kotlin/com/mobilespace/xrnavi/Platform.ios.kt": {
+      "sha256": "d3bbefe32420e7156c71859c9ae5ae6e29a326c5510ab48ce965f3f3af0521eb",
+      "bytes": 560
+    },
+    "shared/build.gradle.kts": {
+      "sha256": "f38b6b4513512d48290c7013d947990f3ceafe9344248f4df03b9ecff1854f4d",
+      "bytes": 2081
+    }
+  }
+}

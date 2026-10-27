@@ -1,0 +1,54 @@
+[
+  {
+    "check": "Initial form has no validation errors",
+    "passed": true
+  },
+  {
+    "check": "Email error shown after interaction",
+    "passed": true
+  },
+  {
+    "check": "Password mismatch shown",
+    "passed": true
+  },
+  {
+    "check": "Mismatch cleared after exact match",
+    "passed": true
+  },
+  {
+    "check": "Only first password visibility changed",
+    "passed": true
+  },
+  {
+    "check": "In-memory passwords and valid state survive theme and rotation",
+    "passed": true
+  },
+  {
+    "check": "Valid form enables create action",
+    "passed": true
+  },
+  {
+    "check": "Submit explicitly reports no backend",
+    "passed": true
+  },
+  {
+    "check": "Submit remains on registration",
+    "passed": true
+  },
+  {
+    "check": "Documents disclose unavailable legal content",
+    "passed": true
+  },
+  {
+    "check": "Corporate mode discloses invitation is not connected",
+    "passed": true
+  },
+  {
+    "check": "Nonsecret values survive rotation and theme",
+    "passed": true
+  },
+  {
+    "check": "Back returns to sign in",
+    "passed": true
+  }
+]

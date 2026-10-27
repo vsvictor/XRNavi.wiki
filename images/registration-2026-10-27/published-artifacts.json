@@ -1,0 +1,82 @@
+{
+  "scope": "S02 final APK local UI verification; P0–P4 deferred; no reader pass or iOS runtime proof",
+  "device": "Samsung SM-X135F Android 16 API36 X135FXXS5BZI3",
+  "density_dpi": 213,
+  "font_scale": 1.0,
+  "reader": "TalkBack disabled",
+  "tablet_window_px": [
+    800,
+    1340
+  ],
+  "phone_test_window_px": [
+    480,
+    1040
+  ],
+  "themes": [
+    "Light",
+    "Dark"
+  ],
+  "orientations": [
+    "Portrait",
+    "Landscape"
+  ],
+  "apk_sha256": "0cc6206433f74c10cab1d51a9c08c5c5b7889009d6e677b77fda756b15130446",
+  "files": {
+    "registration-tablet-portrait-light.png": {
+      "sha256": "dc78c760e0e98a0e17ee4c4ac1651f520bf6d1d10b113ed14bf7e4f748882aa1",
+      "bytes": 479236
+    },
+    "registration-tablet-portrait-dark.png": {
+      "sha256": "6b623ab5b25580b7a54caf65055e222321bb149d37d6f1d4da62fe6d891b64a0",
+      "bytes": 376307
+    },
+    "registration-tablet-landscape-light.png": {
+      "sha256": "9a42022c855c9a0e69bfd06967696a29205cc438f26a6f2287714fc9842fc552",
+      "bytes": 494403
+    },
+    "registration-tablet-landscape-dark.png": {
+      "sha256": "b80885b95961db0a4320445a4b322853d15b1202525b4a8987168365b31e514f",
+      "bytes": 509868
+    },
+    "registration-phone-window-portrait-light.png": {
+      "sha256": "7c4c04a88c64de8db23eb27e18dc22466813eef8fbc8688018be47f77e675a0a",
+      "bytes": 137949
+    },
+    "registration-phone-window-portrait-dark.png": {
+      "sha256": "6b16b3688afc4dce28dfe49c6db980c9c7302dee9fbb7b1cb95ddd148ac91d63",
+      "bytes": 137434
+    },
+    "registration-phone-window-landscape-light.png": {
+      "sha256": "900b73e0c481d78daa80d248148d989e042ab9e6cf010703024c8f785682e46f",
+      "bytes": 222106
+    },
+    "registration-phone-window-landscape-dark.png": {
+      "sha256": "19cdd50759ea8c78e5270c45576ffb4dba8974d7447c3b7aa59f7ba503ad766c",
+      "bytes": 225285
+    },
+    "registration-phone-window-keyboard.png": {
+      "sha256": "085085f5cf2d1b7d4a2c228e6184fdf3b6d1bad7322635f9d17db5fa064af50d",
+      "bytes": 169295
+    },
+    "registration-phone-window-landscape-keyboard.png": {
+      "sha256": "78af338794031b8b8abe5803f9559d62b55154f9ca784d3564779312289917bf",
+      "bytes": 55584
+    },
+    "registration-local-submit-unavailable.png": {
+      "sha256": "9430cb051d04f901586a288893dd2690f9285dbc27f98b15d61f2308e5a58395",
+      "bytes": 132166
+    },
+    "registration-touch-results.json": {
+      "sha256": "655bff744520fd95baaef54c41cdc88091c043796d6d676dd1e363b43f1a5c48",
+      "bytes": 1076
+    },
+    "registration-window-results.json": {
+      "sha256": "e92d443a4831f4564ecf4bbfd5cbed4cc527bfcc0ab467f58bcce73881b7f795",
+      "bytes": 634
+    },
+    "registration-build-fingerprint.json": {
+      "sha256": "a2f2713cb20b2d81d420dfb28d6b9a7613242e561a9f9a83407133a157c1195d",
+      "bytes": 1869
+    }
+  }
+}

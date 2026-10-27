@@ -1,0 +1,34 @@
+[
+  {
+    "check": "Phone window keyboard is open",
+    "passed": true
+  },
+  {
+    "check": "Phone window scroll reaches create action",
+    "passed": true
+  },
+  {
+    "check": "Phone window scroll reaches return link",
+    "passed": true
+  },
+  {
+    "check": "Bottom link returns to sign in",
+    "passed": true
+  },
+  {
+    "check": "Cancelled scenario does not restore name",
+    "passed": true
+  },
+  {
+    "check": "Landscape keyboard opens",
+    "passed": true
+  },
+  {
+    "check": "Landscape scroll reaches return link",
+    "passed": true
+  },
+  {
+    "check": "Android back cancels registration",
+    "passed": true
+  }
+]
