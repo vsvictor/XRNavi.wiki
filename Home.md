@@ -2,6 +2,7 @@ Welcome to the XRNavi wiki!
 
 ## Звіти
 
+- [S08 Phone Portrait Light: контрольоване візуальне порівняння та уточнення доказів S07/S08 — 28 жовтня 2026 року](S08-Controlled-Visual-Comparison-2026-10-28)
 - [S41–S45: локальне відновлення пароля, debug-стани та докази — 27 жовтня 2026 року](Password-Recovery-UI-Verification-2026-10-27)
 - [S02: локальний UI реєстрації, перевірки й обмеження — 27 жовтня 2026 року](Registration-UI-Verification-2026-10-27)
 - [Map: узгодженість, причина чорного launch-кадру та відкладені роботи після доступу Team X9 — 27 жовтня 2026 року](Map-Consistency-Launch-Diagnosis-and-Team-Handoff-2026-10-27)
