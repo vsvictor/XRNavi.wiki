@@ -2,6 +2,7 @@ Welcome to the XRNavi wiki!
 
 ## Звіти
 
+- [S16 — локальні конфігурації демотранспорту: реалізація та перевірки — 29 жовтня 2026 року](S16-Local-Vehicle-Configurations-2026-10-29)
 - [Android: повторна перевірка демопарку в Portrait і Landscape — 29 жовтня 2026 року](Android-Demo-Fleet-Regression-2026-10-29)
 - [S10 Garage — повторна перевірка та відкладені задачі — 28 жовтня 2026 року](S10-Garage-Deferred-Checks-2026-10-28)
 - [S08 Phone Portrait Light: контрольоване візуальне порівняння та уточнення доказів S07/S08 — 28 жовтня 2026 року](S08-Controlled-Visual-Comparison-2026-10-28)
