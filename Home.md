@@ -2,6 +2,7 @@ Welcome to the XRNavi wiki!
 
 ## Звіти
 
+- [Android: повторна перевірка демопарку в Portrait і Landscape — 29 жовтня 2026 року](Android-Demo-Fleet-Regression-2026-10-29)
 - [S10 Garage — повторна перевірка та відкладені задачі — 28 жовтня 2026 року](S10-Garage-Deferred-Checks-2026-10-28)
 - [S08 Phone Portrait Light: контрольоване візуальне порівняння та уточнення доказів S07/S08 — 28 жовтня 2026 року](S08-Controlled-Visual-Comparison-2026-10-28)
 - [S41–S45: локальне відновлення пароля, debug-стани та докази — 27 жовтня 2026 року](Password-Recovery-UI-Verification-2026-10-27)
