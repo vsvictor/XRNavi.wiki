@@ -55,6 +55,7 @@
 - Після спільних тестів і Android-збірок: `:shared:testAndroidHostTest --rerun-tasks` — 83/83; `:androidApp:assembleDebug` і `:androidApp:assembleDebugAndroidTest` — успішно. Після змін тестового проходу фінальний фізичний UI-прогін — 1/1.
 - Фінальний Debug APK SHA-256: `8eb8a20b845a9006e9078e0ef201b079caaac0903c2cd1d594d92229e41d3412`. AndroidTest APK SHA-256: `747ec041588f59ad372ac6fc5ec92fb17ab7934cbbad4392dc803d4a2bb75770`. Це локальна збірка над HEAD `2b3b201` із незакоміченими змінами цього циклу; ці хеші не описують незмінений коміт.
 - З фінального запуску збережено 9 справжніх PNG і окремі текстові UI-дерева. Усі PNG перевірені за форматом та SHA-256; Portrait — 1344×2992 px, Landscape — 2992×1344 px. Файли залишилися лише у локальних session artifacts; вони не завантажені й не мають публічних URL.
+- Після підтвердження користувача той самий Debug APK встановлено на Pixel і запущено: `versionName=1.0`, `versionCode=1`, пакет `com.mobilespace.xrnavi` присутній. Попередні локальні дані не перевірялися й не вважаються відновленими.
 
 | Файл | Тема / стан | SHA-256 |
 |---|---|---|
@@ -68,7 +69,7 @@
 | `s18-saved-multipoint-blocked.png` | Light / Portrait, збережений багатоточковий план | `9dfb4804c953644200c5891ee34d8196c4a0e69e80fc09fc182f44d36fca541c` |
 | `s18-cancel-keeps-applied-plan.png` | Light / Portrait, після Cancel | `fae0a5fe580b0d634835a722ddb49a1ac6d10120592af460e4457af6b6ac45d8` |
 
-Після завершення Gradle instrumented test перевірка `pm path com.mobilespace.xrnavi` на Pixel не повернула встановленого пакета. Звіт фіксує стан як неперевірений/потребує відновлення; застосунок не перевстановлювався, а його попередні локальні дані не можна вважати відновленими цим тестом.
+Після завершення Gradle instrumented test перевірка `pm path com.mobilespace.xrnavi` на Pixel не повернула встановленого пакета. Пізніше, за згодою користувача, фінальну Debug-збірку встановлено й запущено. Стан попередніх локальних даних лишається невідомим і не вважається відновленим.
 
 ## B — повідомлено користувачем
 
@@ -112,7 +113,7 @@
 - Функціональний телефонний прохід Pixel наведено вище; зіставлення телефонних кадрів із Figma, інші моделі телефонів та максимальний Dynamic Type не перевірялися.
 - iOS-збірка та iOS runtime — не перевірялися.
 - Реальні VoiceOver/TalkBack оголошення й навігація фокусом — не перевірялися.
-- PNG доступні лише як локальні артефакти, не як публічні посилання. Після тестового запуску XRNavi відсутній серед встановлених пакетів Pixel; відновлення застосунку й локальних даних не виконувалося.
+- PNG доступні лише як локальні артефакти, не як публічні посилання. Фінальну Debug-збірку після тесту встановлено й запущено за згодою користувача; попередні локальні дані не перевірялися й не відновлювалися.
 - P0–P4, QoS, ліцензування та release readiness залишаються у попередньому статусі.
 
 ## Незмінені межі
@@ -178,6 +179,7 @@ This report follows [S37 — long labels, editing, and keyboard](S37-Long-Labels
 - After shared tests and Android builds: `:shared:testAndroidHostTest --rerun-tasks` passed 83/83; `:androidApp:assembleDebug` and `:androidApp:assembleDebugAndroidTest` passed. The final physical UI run after the test changes passed 1/1.
 - Final Debug APK SHA-256: `8eb8a20b845a9006e9078e0ef201b079caaac0903c2cd1d594d92229e41d3412`. AndroidTest APK SHA-256: `747ec041588f59ad372ac6fc5ec92fb17ab7934cbbad4392dc803d4a2bb75770`. These are local builds on top of HEAD `2b3b201` with uncommitted changes from this cycle; the hashes do not identify the unchanged commit alone.
 - Nine actual PNGs and separate text UI trees were preserved from the final run. All PNG formats and SHA-256 values were verified; Portrait images are 1344×2992 px and Landscape images are 2992×1344 px. Files remain only in local session artifacts; they were not uploaded and have no public URLs.
+- After user approval, the same Debug APK was installed on the Pixel and launched: `versionName=1.0`, `versionCode=1`, package `com.mobilespace.xrnavi` present. Prior local data was not checked and is not considered restored.
 
 | File | Theme / state | SHA-256 |
 |---|---|---|
@@ -191,7 +193,7 @@ This report follows [S37 — long labels, editing, and keyboard](S37-Long-Labels
 | `s18-saved-multipoint-blocked.png` | Light / Portrait, saved multi-stop plan | `9dfb4804c953644200c5891ee34d8196c4a0e69e80fc09fc182f44d36fca541c` |
 | `s18-cancel-keeps-applied-plan.png` | Light / Portrait, after Cancel | `fae0a5fe580b0d634835a722ddb49a1ac6d10120592af460e4457af6b6ac45d8` |
 
-After the Gradle instrumented test completed, `pm path com.mobilespace.xrnavi` on the Pixel returned no installed package. The report records this as unverified/needs restoration; the app was not reinstalled, and the test cannot be treated as restoring its prior local data.
+After the Gradle instrumented test completed, `pm path com.mobilespace.xrnavi` on the Pixel returned no installed package. Later, with the user's approval, the final Debug build was installed and launched. The state of prior local data remains unknown and is not considered restored.
 
 ## B — user-reported
 
@@ -235,7 +237,7 @@ These questions are included in the published report for the design side to answ
 - The functional Pixel phone pass is listed above; comparison of phone captures with Figma, other phone models, and maximum Dynamic Type were not checked.
 - iOS build and runtime were not checked.
 - Real VoiceOver/TalkBack announcements and focus navigation were not checked.
-- PNGs are available only as local artifacts, not public links. XRNavi is absent from the Pixel's installed packages after the test; restoring the app and local data was not performed.
+- PNGs are available only as local artifacts, not public links. The final Debug build was installed and launched after the test with the user's approval; prior local data was not checked or restored.
 - P0–P4, QoS, licensing, and release readiness remain at their prior status.
 
 ## Unchanged boundaries
