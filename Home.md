@@ -2,6 +2,7 @@ Welcome to the XRNavi wiki!
 
 ## Звіти
 
+- [S18 — локальний редактор проміжних зупинок: реалізація та перевірка — 30 жовтня 2026 року](S18-Route-Stops-Implementation-and-Verification-2026-10-30)
 - [S37 — візуальне зіставлення Figma та цільова адаптація UI — 29 жовтня 2026 року](S37-Figma-Visual-Comparison-2026-10-29)
 - [S37 — локальні збережені місця: реалізація та перевірки — 29 жовтня 2026 року](S37-Saved-Places-Implementation-and-Verification-2026-10-29)
 - [S16 — візуальне узгодження конфігурацій із Figma та докази — 29 жовтня 2026 року](S16-Figma-Visual-Alignment-2026-10-29)
