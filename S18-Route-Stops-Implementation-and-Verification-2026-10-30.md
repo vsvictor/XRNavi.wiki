@@ -4,7 +4,7 @@
 
 У Map додано локальний редактор проміжних зупинок. Він працює з підтвердженими демоадресами та місцями з локального «Обраного», зберігає зміни як чернетку до явного Save і не змінює Origin/Destination. Для плану з проміжними зупинками застосунок чесно показує, що багатоточковий Preview не підключено; старий двоточковий маршрут, ETA, відстань і запуск навігації не подаються як результат такого плану.
 
-Спільні тести й Android-збірки пройшли. Цільовий S18-прохід на фізичному планшеті SM-X135F / Android 16 — 1/1; повний `ProfileSettingsRuntimeTest` — 7/7. Figma-зображення не отримані, тому візуальне зіставлення не виконане. У цьому циклі перевірено планшет, не телефон.
+Спільні тести й Android-збірки пройшли. S18 UI-прохід перевірено на фізичному планшеті Samsung SM-X135F / Android 16 (1/1) і фізичному телефоні Pixel 9 Pro XL / Android 17 (1/1); повний `ProfileSettingsRuntimeTest` на планшеті — 7/7. На телефоні окремо перевірено Light/Dark, Portrait/Landscape та фактичний колір фону у збережених кадрах. Figma-зображення не отримані, тому візуальне зіставлення з макетами не виконане.
 
 Цей звіт продовжує [S37 — довгі ярлики, редагування та клавіатура](S37-Long-Labels-Editing-Keyboard-2026-10-30) і використовує дизайн-орієнтири, наведені в запиті S18 для Figma-файлу `atSi2dQTrI7763POEO2w1a`.
 
@@ -43,7 +43,32 @@
 - Debug APK SHA-256: `7e81e6b9dfff0727f38d1343a81bd67fe2cbbda898ed5027e88e6703436c4be9`.
 - AndroidTest APK SHA-256: `99816e2a0589a530632029eafa33f86a38433e97d35ae0395fc75f957457d316`.
 - XML-результат цільового тесту ідентифікує пристрій як `SM-X135F - 16`; повний клас має результат 7/7.
-- UI-сценарій виконував знімки екрана, але після завершення їх не вдалося отримати з пристрою як файли. Формат і байти зображень не перевірені, SHA-256 captures не обчислювалися. До цієї wiki-сторінки медіа не додано; локальні чи тимчасові шляхи не є публічними доказами.
+- Під час планшетного UI-сценарію виконувалися знімки екрана, але після того прогону їх не вдалося отримати з пристрою як файли. Формат і байти планшетних зображень не перевірені, SHA-256 captures для них не обчислювалися. До цієї wiki-сторінки медіа не додано; локальні чи тимчасові шляхи не є публічними доказами. Телефонні артефакти наведено окремо нижче.
+
+### Додатковий фізичний телефонний прохід — Pixel 9 Pro XL
+
+- Успішний цільовий запуск: `RouteStopsRuntimeTest.routeStopsDraftSearchSaveCancelThemeAndRotationStayConsistent`, 1/1, без пропусків; XML результату — `2026-10-30T09:32:23Z`.
+- Пристрій: фізичний Pixel 9 Pro XL, Android 17 / API 37; фізичний дисплей 1344×2992 px, налаштована щільність 608 dpi. Початковий системний режим — Light; font scale 1.0; `ENABLED_ACCESSIBILITY_SERVICES` порожній, `accessibility_enabled=0`. Тест стартував у Portrait, перевірив Light і Dark, повернувся через Landscape до Portrait. Автоповорот до та після тесту був вимкнений (`accelerometer_rotation=0`, `user_rotation=0`); тимчасовий `user_rotation` відновлено до 0.
+- UI-прохід охопив створення двох демозупинок, перестановку, заміну адреси, видалення, Save, блокування двоточкового Preview для багатоточкового плану, Cancel доданої чернеткової зупинки та збереження застосованого плану.
+- На першій фізичній перевірці знімок Dark/Landscape показав заголовок редактора з низьким контрастом. Заголовку задано явний `MaterialTheme.colorScheme.onBackground`; у фінальному Dark/Landscape кадрі заголовок контрастний. У тесті також додано перевірку фактично відрендереного кольору фону, а не лише збереженого значення налаштування.
+- Для phone viewport уточнено інструментовані жести: CTA деморежиму тепер прокручується до видимої області, а дія зупинки шукається з відстанню, масштабованою за щільністю дисплея. Це коригування тестового наведення, а не зміна поведінки редактора зупинок.
+- Після спільних тестів і Android-збірок: `:shared:testAndroidHostTest --rerun-tasks` — 83/83; `:androidApp:assembleDebug` і `:androidApp:assembleDebugAndroidTest` — успішно. Після змін тестового проходу фінальний фізичний UI-прогін — 1/1.
+- Фінальний Debug APK SHA-256: `8eb8a20b845a9006e9078e0ef201b079caaac0903c2cd1d594d92229e41d3412`. AndroidTest APK SHA-256: `747ec041588f59ad372ac6fc5ec92fb17ab7934cbbad4392dc803d4a2bb75770`. Це локальна збірка над HEAD `2b3b201` із незакоміченими змінами цього циклу; ці хеші не описують незмінений коміт.
+- З фінального запуску збережено 9 справжніх PNG і окремі текстові UI-дерева. Усі PNG перевірені за форматом та SHA-256; Portrait — 1344×2992 px, Landscape — 2992×1344 px. Файли залишилися лише у локальних session artifacts; вони не завантажені й не мають публічних URL.
+
+| Файл | Тема / стан | SHA-256 |
+|---|---|---|
+| `s18-light-empty.png` | Light / Portrait, порожній список | `b9440c2f2e3bc2eb124b0351e5bbe9a76e92d1442622a8440007dd0ca234d67e` |
+| `s18-light-first-stop.png` | Light / Portrait, перша зупинка | `ab20a1212b1523bb4a0fa5c546733a62b147c49e14b55528bad2c527f16bdcbf` |
+| `s18-two-stops-before-reorder.png` | Light / Portrait, дві зупинки до перестановки | `54c405d8fc1ad12bd248cae1128959c6165b9813e53d3e39e9de50eefd752ffe` |
+| `s18-light-reordered.png` | Light / Portrait, після перестановки | `adfcd55cc6dbe9bab9a3b35605e1c173a3810c1eb4d8be4459ee503b698d3917` |
+| `s18-dark-draft.png` | Dark / Portrait, чернетка | `bf7c43def0bc9d1452e98bc4ea51c7a20b55a175412bb749f411e39810d4a837` |
+| `s18-dark-landscape.png` | Dark / Landscape | `d7937ba94d23b221e47fa635d18c4d9ca3aa138407c3d4c5aa5ef2ed04581752` |
+| `s18-light-landscape.png` | Light / Landscape | `17bca5e22c048ec67a8c6f669d44e813625dfdff5688e5d60b6ba445aa6e5202` |
+| `s18-saved-multipoint-blocked.png` | Light / Portrait, збережений багатоточковий план | `9dfb4804c953644200c5891ee34d8196c4a0e69e80fc09fc182f44d36fca541c` |
+| `s18-cancel-keeps-applied-plan.png` | Light / Portrait, після Cancel | `fae0a5fe580b0d634835a722ddb49a1ac6d10120592af460e4457af6b6ac45d8` |
+
+Після завершення Gradle instrumented test перевірка `pm path com.mobilespace.xrnavi` на Pixel не повернула встановленого пакета. Звіт фіксує стан як неперевірений/потребує відновлення; застосунок не перевстановлювався, а його попередні локальні дані не можна вважати відновленими цим тестом.
 
 ## B — повідомлено користувачем
 
@@ -84,10 +109,10 @@
 ### Інші неперевірені пункти
 
 - Візуальне зіставлення з Figma, дизайн-схвалення та pixel parity — не виконувалися.
-- Телефонні Portrait/Landscape формати — не перевірялися; фізичний планшет не є заміною телефону.
+- Функціональний телефонний прохід Pixel наведено вище; зіставлення телефонних кадрів із Figma, інші моделі телефонів та максимальний Dynamic Type не перевірялися.
 - iOS-збірка та iOS runtime — не перевірялися.
 - Реальні VoiceOver/TalkBack оголошення й навігація фокусом — не перевірялися.
-- Перевірені байти PNG та хеші скриншотів — відсутні.
+- PNG доступні лише як локальні артефакти, не як публічні посилання. Після тестового запуску XRNavi відсутній серед встановлених пакетів Pixel; відновлення застосунку й локальних даних не виконувалося.
 - P0–P4, QoS, ліцензування та release readiness залишаються у попередньому статусі.
 
 ## Незмінені межі
@@ -102,7 +127,7 @@ S18 додає локальне керування планом зупинок, 
 
 A local intermediate-stops editor is now available from Map. It uses confirmed demo addresses and locally saved places, keeps edits as a draft until explicit Save, and does not modify Origin or Destination. For plans containing intermediate stops, the app clearly states that multi-stop Preview is not connected; it does not present the old two-point route, ETA, distance, or navigation launch as the result of that plan.
 
-Shared tests and Android builds passed. The focused S18 run on a physical SM-X135F tablet / Android 16 passed 1/1; the full `ProfileSettingsRuntimeTest` passed 7/7. Figma images were not obtained, so no visual comparison was performed. This cycle tested a tablet, not a phone.
+Shared tests and Android builds passed. The S18 UI flow passed on a physical Samsung SM-X135F tablet / Android 16 (1/1) and a physical Pixel 9 Pro XL phone / Android 17 (1/1); the full `ProfileSettingsRuntimeTest` passed 7/7 on the tablet. Light/Dark, Portrait/Landscape, and the rendered background color were separately checked on the phone. Figma images were not obtained, so no comparison with design frames was performed.
 
 This report follows [S37 — long labels, editing, and keyboard](S37-Long-Labels-Editing-Keyboard-2026-10-30) and uses the S18 Figma design references supplied in the task for file `atSi2dQTrI7763POEO2w1a`.
 
@@ -141,7 +166,32 @@ This report follows [S37 — long labels, editing, and keyboard](S37-Long-Labels
 - Debug APK SHA-256: `7e81e6b9dfff0727f38d1343a81bd67fe2cbbda898ed5027e88e6703436c4be9`.
 - AndroidTest APK SHA-256: `99816e2a0589a530632029eafa33f86a38433e97d35ae0395fc75f957457d316`.
 - The focused test XML identifies the device as `SM-X135F - 16`; the full class result is 7/7.
-- The UI scenario took screenshots, but they could not be retrieved from the device as files after the run. Image bytes and format were not verified, screenshot SHA-256 values were not calculated, and no media is attached to this wiki page. Local or temporary paths are not public evidence.
+- The tablet UI run took screenshots, but they could not be retrieved from the device as files after that run. Tablet image bytes and format were not verified, and screenshot SHA-256 values were not calculated for them. No media is attached to this wiki page; local or temporary paths are not public evidence. Phone artifacts are listed separately below.
+
+### Additional physical phone run — Pixel 9 Pro XL
+
+- Successful focused run: `RouteStopsRuntimeTest.routeStopsDraftSearchSaveCancelThemeAndRotationStayConsistent`, 1/1, no skips; result XML timestamp `2026-10-30T09:32:23Z`.
+- Device: physical Pixel 9 Pro XL, Android 17 / API 37; physical display 1344×2992 px, configured density 608 dpi. Initial system mode was Light; font scale 1.0; `ENABLED_ACCESSIBILITY_SERVICES` was empty and `accessibility_enabled=0`. The test started in Portrait, checked Light and Dark, rotated through Landscape, and returned to Portrait. Auto-rotate was disabled before and after the test (`accelerometer_rotation=0`, `user_rotation=0`); temporary `user_rotation` was restored to 0.
+- The UI flow covered adding two demo stops, reordering, replacing an address, deleting a stop, Save, blocking two-point Preview for a multi-stop plan, cancelling a draft stop, and retaining the applied plan.
+- The first physical capture revealed low contrast for the editor header in Dark/Landscape. The header now explicitly uses `MaterialTheme.colorScheme.onBackground`; the final Dark/Landscape capture shows a contrasting title. The test also checks the actually rendered background color, not only the stored theme preference.
+- Instrumented interactions were adapted to the phone viewport: the demo-mode CTA is scrolled into view, and stop actions are matched using a density-scaled distance. These are test-targeting corrections, not changes to route-stop behavior.
+- After shared tests and Android builds: `:shared:testAndroidHostTest --rerun-tasks` passed 83/83; `:androidApp:assembleDebug` and `:androidApp:assembleDebugAndroidTest` passed. The final physical UI run after the test changes passed 1/1.
+- Final Debug APK SHA-256: `8eb8a20b845a9006e9078e0ef201b079caaac0903c2cd1d594d92229e41d3412`. AndroidTest APK SHA-256: `747ec041588f59ad372ac6fc5ec92fb17ab7934cbbad4392dc803d4a2bb75770`. These are local builds on top of HEAD `2b3b201` with uncommitted changes from this cycle; the hashes do not identify the unchanged commit alone.
+- Nine actual PNGs and separate text UI trees were preserved from the final run. All PNG formats and SHA-256 values were verified; Portrait images are 1344×2992 px and Landscape images are 2992×1344 px. Files remain only in local session artifacts; they were not uploaded and have no public URLs.
+
+| File | Theme / state | SHA-256 |
+|---|---|---|
+| `s18-light-empty.png` | Light / Portrait, empty list | `b9440c2f2e3bc2eb124b0351e5bbe9a76e92d1442622a8440007dd0ca234d67e` |
+| `s18-light-first-stop.png` | Light / Portrait, first stop | `ab20a1212b1523bb4a0fa5c546733a62b147c49e14b55528bad2c527f16bdcbf` |
+| `s18-two-stops-before-reorder.png` | Light / Portrait, two stops before reorder | `54c405d8fc1ad12bd248cae1128959c6165b9813e53d3e39e9de50eefd752ffe` |
+| `s18-light-reordered.png` | Light / Portrait, after reorder | `adfcd55cc6dbe9bab9a3b35605e1c173a3810c1eb4d8be4459ee503b698d3917` |
+| `s18-dark-draft.png` | Dark / Portrait, draft | `bf7c43def0bc9d1452e98bc4ea51c7a20b55a175412bb749f411e39810d4a837` |
+| `s18-dark-landscape.png` | Dark / Landscape | `d7937ba94d23b221e47fa635d18c4d9ca3aa138407c3d4c5aa5ef2ed04581752` |
+| `s18-light-landscape.png` | Light / Landscape | `17bca5e22c048ec67a8c6f669d44e813625dfdff5688e5d60b6ba445aa6e5202` |
+| `s18-saved-multipoint-blocked.png` | Light / Portrait, saved multi-stop plan | `9dfb4804c953644200c5891ee34d8196c4a0e69e80fc09fc182f44d36fca541c` |
+| `s18-cancel-keeps-applied-plan.png` | Light / Portrait, after Cancel | `fae0a5fe580b0d634835a722ddb49a1ac6d10120592af460e4457af6b6ac45d8` |
+
+After the Gradle instrumented test completed, `pm path com.mobilespace.xrnavi` on the Pixel returned no installed package. The report records this as unverified/needs restoration; the app was not reinstalled, and the test cannot be treated as restoring its prior local data.
 
 ## B — user-reported
 
@@ -182,10 +232,10 @@ These questions are included in the published report for the design side to answ
 ### Other unverified items
 
 - Figma visual comparison, design approval, and pixel parity were not performed.
-- Phone Portrait/Landscape formats were not checked; a physical tablet does not substitute for a phone.
+- The functional Pixel phone pass is listed above; comparison of phone captures with Figma, other phone models, and maximum Dynamic Type were not checked.
 - iOS build and runtime were not checked.
 - Real VoiceOver/TalkBack announcements and focus navigation were not checked.
-- Verified screenshot PNG bytes and screenshot hashes are unavailable.
+- PNGs are available only as local artifacts, not public links. XRNavi is absent from the Pixel's installed packages after the test; restoring the app and local data was not performed.
 - P0–P4, QoS, licensing, and release readiness remain at their prior status.
 
 ## Unchanged boundaries
