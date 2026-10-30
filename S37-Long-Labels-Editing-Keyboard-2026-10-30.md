@@ -1,5 +1,71 @@
 # S37 — довгі ярлики, редагування та клавіатура — 2026-10-30
 
+## Додаток — фізичне підтвердження Samsung Keyboard Done — 2026-10-30
+
+Цей додаток оновлює статус IME Done з попереднього звіту. Ручні натискання виконані користувачем і його підтвердження зараховано як **B**, не як незалежно виконаний прохід. На прохання користувача цього разу не записували відео чи ручні натискання.
+
+### A — незалежно перевірені умови та стани
+
+- Фізичний пристрій: планшет Samsung SM-X135F, Android 16 / API 36; це не телефон.
+- Під час перевірки підтверджені Samsung Keyboard (`com.samsung.android.honeyboard/.service.HoneyBoardService`, версія 5.9.30.97), font scale 1.0 і відсутність активної служби читача екрана.
+- На пристрої після взаємодій перевірено, що IME сховалася, редактор/список лишився у відповідному стані, а після Cancel збережений ярлик залишився початковим. У проході Save дерево UI показало змінений ярлик `площа Ринок, 1 інша`, тоді як підтверджена адреса залишилась `площа Ринок, 1`.
+- Умови інстальованого debug APK ідентифікуються SHA-256 `697ac3ced445e87da9df3d24c61634953071e05adde3445ea74f9e37c1bec93c`. Цей артефакт було побудовано й зафіксовано до ручного проходу; у цьому додатку код не змінювався і збірки/тести повторно не запускалися.
+- Кодовий репозиторій мав локальні зміни на момент перевірки (3 tracked-файли та 5 untracked-об'єктів); HEAD `0888692307fcf87165dcef480477333871a24a9f` не є самодостатнім ідентифікатором брудного дерева. Зміни кодового репозиторію не комічено і не публікувалося.
+
+### B — вручну виконано та підтверджено користувачем
+
+| Тема | Орієнтація | Підтверджений користувачем результат |
+|---|---|---|
+| Light | Portrait | Фізичне натискання Done сховало клавіатуру, чернетка лишилась у редакторі; Cancel відкинув чернетку і зберіг початковий ярлик. Окремий повтор Done → Save застосував зміну ярлика. |
+| Dark | Portrait | Фізичне натискання Done сховало клавіатуру; Cancel відкинув чернетку. |
+| Light | Landscape | Фізичне натискання Done сховало клавіатуру; Cancel відкинув чернетку. |
+| Dark | Landscape | Фізичне натискання Done сховало клавіатуру; Cancel відкинув чернетку. |
+
+У всіх комбінаціях користувач підтвердив проходження. Ручний досвід належить категорії **B**; перевірки UI-стану після кроків — категорії **A**. Цей додаток не стверджує, що агент самостійно натискав фізичну кнопку. Відео/скриншоти ручного натискання не зберігалися за прямою вказівкою користувача.
+
+### C — історичні автоматизовані результати
+
+Попередній звіт фіксує успішні `:shared:testAndroidHostTest --rerun-tasks`, `:androidApp:assembleDebug`, `:androidApp:assembleDebugAndroidTest`, S37 UI-перевірку та повний `ProfileSettingsRuntimeTest` (7/7). Це результати попереднього прогону, а не нові запуски цього додатка.
+
+### D — що лишається поза цим підтвердженням
+
+- Фізичний Samsung Done підтверджено в усіх чотирьох комбінаціях Light/Dark × Portrait/Landscape; це закриває попередній пункт «IME Done залишається неперевіреним».
+- Незалежний запис ручного проходу не створювався. Реальне озвучення VoiceOver/TalkBack, максимальний Dynamic Type, фізичний телефон, iOS/X9, Figma-візуальне зіставлення, QoS, ліцензування та release readiness цим додатком не перевірялися; їхній попередній статус не змінено.
+- Звіт і локальні артефакти не є записом чи публічним доказом ручних натискань.
+
+## Addendum — physical Samsung Keyboard Done confirmation — 2026-10-30
+
+This addendum updates the IME Done status from the original report. The user performed and confirmed the physical interactions; they are classified as **B**, not as an independently performed pass. At the user's request, no video or recording of the manual presses was made.
+
+### A — independently checked conditions and states
+
+- Physical device: Samsung SM-X135F tablet, Android 16 / API 36; this is not a phone.
+- The active keyboard was confirmed as Samsung Keyboard (`com.samsung.android.honeyboard/.service.HoneyBoardService`, version 5.9.30.97); font scale was 1.0 and no screen-reader service was active.
+- After interactions, device state checks confirmed that the IME was hidden and the editor/list was in the expected state. After Cancel, the saved label remained unchanged. After the Save pass, the UI tree showed the changed label `площа Ринок, 1 інша`, while the confirmed address remained `площа Ринок, 1`.
+- The installed debug APK is identified by SHA-256 `697ac3ced445e87da9df3d24c61634953071e05adde3445ea74f9e37c1bec93c`. This artifact had been built and recorded before the manual pass; no code was changed and no build/tests were rerun for this addendum.
+- The source repository had local changes at verification time (3 tracked files and 5 untracked objects); HEAD was `0888692307fcf87165dcef480477333871a24a9f`, which alone does not identify the dirty working tree. No source-repository changes were committed or published.
+
+### B — performed manually and confirmed by the user
+
+| Theme | Orientation | User-confirmed result |
+|---|---|---|
+| Light | Portrait | Physical Done press hid the keyboard and left the draft in the editor; Cancel discarded the draft and preserved the original label. A separate Done → Save repetition applied the label change. |
+| Dark | Portrait | Physical Done press hid the keyboard; Cancel discarded the draft. |
+| Light | Landscape | Physical Done press hid the keyboard; Cancel discarded the draft. |
+| Dark | Landscape | Physical Done press hid the keyboard; Cancel discarded the draft. |
+
+The user confirmed all four combinations. The manual interactions are category **B**; post-step UI-state checks are category **A**. This report does not claim that the agent itself physically pressed the device button. No video/screenshots of the manual presses were saved, as explicitly requested.
+
+### C — historical automated results
+
+The preceding report records successful `:shared:testAndroidHostTest --rerun-tasks`, `:androidApp:assembleDebug`, `:androidApp:assembleDebugAndroidTest`, the S37 UI check, and the full `ProfileSettingsRuntimeTest` (7/7). These are results from the earlier run, not new executions for this addendum.
+
+### D — outside the scope of this confirmation
+
+- Physical Samsung Done is confirmed in all four Light/Dark × Portrait/Landscape combinations; this closes the previous “IME Done remains unverified” item.
+- No independent recording of the manual pass was made. Real VoiceOver/TalkBack announcements, maximum Dynamic Type, a physical phone, iOS/X9, Figma visual comparison, QoS, licensing, and release readiness were not checked by this addendum; their prior status is unchanged.
+- This report and local artifacts are not a recording or public evidence of the physical presses.
+
 ## Підсумок
 
 У перевіреному сценарії перейменування локального обраного виправлено відсутність початкового фокуса: поле отримує фокус і клавіатуру при відкритті редактора. Діалог має адаптивне прокручуване тіло; Save і Cancel залишаються доступними, збереження відбувається лише явною дією Save, а Android Back спочатку закриває клавіатуру. Довгий ярлик зберігається повністю, підтверджена адреса не змінюється. Перевірки виконано на фізичному планшеті Android; це не перевірка телефону, максимального Dynamic Type або читача екрана.
@@ -60,7 +126,7 @@ Screenshot `cancel-draft` зроблено після першого Back, ко�
 
 ## D — не перевірено або потребує дії
 
-- **IME Done залишається неперевіреним.** У попередніх спробах синтетичні UI/IME дії не закривали клавіатуру, тому продуктовий callback не вважається доказом фактичної роботи кнопки Samsung Keyboard «Готово». Потрібен окремий ручний прохід на пристрої: натиснути Done, упевнитися, що клавіатура закрилася, редактор залишився відкритим, а ярлик не зберігся без Save. Це головна додаткова дія перед закриттям цього пункту.
+- **Історичний статус IME Done у момент публікації цього звіту був неперевіреним.** Його оновлено додатком вище: користувач підтвердив фізичне натискання Samsung Keyboard Done у чотирьох комбінаціях теми/орієнтації, а також повтор Done → Save у Light/Portrait.
 - Скриншоти є лише для Light Portrait. Інші тема-орієнтаційні комбінації підтверджені UI-тестом, але окремих локальних captures цього циклу для них немає.
 - Dark/Light із максимальним системним масштабом тексту, телефонний пристрій, VoiceOver/TalkBack та їхнє реальне озвучення не перевірялися.
 - Цей звіт не є Figma-візуальним порівнянням; Figma-доступ, нові експорти, дизайн-схвалення та pixel parity не підтверджувалися.
