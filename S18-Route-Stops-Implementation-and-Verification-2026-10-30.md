@@ -1,5 +1,9 @@
 # S18 — локальний редактор проміжних зупинок: реалізація та перевірка — 2026-10-30
 
+> **Оновлення 2026-10-31:** поточний повний `ProfileSettingsRuntimeTest` — **Pixel 7/7, Samsung 7/7**, без падінь і пропусків. Наведені нижче 4/7 та 6/7 є історичними результатами, не поточним станом. Новий двомовний підсумок, A/B/C/D, ідентифікація APK та публічні PNG/UI dumps/логи: [S18 — завершення Android-регресій](S18-Android-Regression-Verification-2026-10-31).
+>
+> **Update 2026-10-31:** the current complete `ProfileSettingsRuntimeTest` passed **Pixel 7/7, Samsung 7/7**, with no failures or skips. The 4/7 and 6/7 results below are historical. See [S18 Android regression verification](S18-Android-Regression-Verification-2026-10-31) for the bilingual A/B/C/D update, APK identity and public PNG/UI dump/log evidence.
+
 ## Підсумок
 
 У Map додано локальний редактор проміжних зупинок. Він працює з підтвердженими демоадресами та місцями з локального «Обраного», зберігає зміни як чернетку до явного Save і не змінює Origin/Destination. Для плану з проміжними зупинками застосунок чесно показує, що багатоточковий Preview не підключено; старий двоточковий маршрут, ETA, відстань і запуск навігації не подаються як результат такого плану.
