@@ -1,0 +1,169 @@
+{
+  "source_worktree_dirty": true,
+  "files": [
+    {
+      "path": "pixel/S37-light-portrait-after-cancel-action.png",
+      "sha256": "88b58b88535119ae8d13620c9ef49a529d77951053573918c552d2d1acac6a8f",
+      "bytes": 237332,
+      "format": "PNG",
+      "width": 1344,
+      "height": 2992
+    },
+    {
+      "path": "pixel/S37-light-portrait-after-cancel-action.txt",
+      "sha256": "3a40090544782b26cd1d3407ac1f1a5014c07401034353e88cc4b97c68eb6986",
+      "bytes": 7054
+    },
+    {
+      "path": "pixel/S37-profile-deletion-empty-state.png",
+      "sha256": "172910ea7c4f96dcd09f03cbac940b69e6baeba3bb290d627626a5c2e7d26f5e",
+      "bytes": 202324,
+      "format": "PNG",
+      "width": 1344,
+      "height": 2992
+    },
+    {
+      "path": "pixel/S37-profile-deletion-empty-state.txt",
+      "sha256": "786321259141004f2e0afaef019ccb15019775d1867645d4993f7be181eb04ab",
+      "bytes": 6071
+    },
+    {
+      "path": "pixel/action-target-видалити-53454602-action.txt",
+      "sha256": "8e396c73fb5730b3fc0a0ab92397591535901d46d347b325fd4d0fe9a2a08ddf",
+      "bytes": 1041
+    },
+    {
+      "path": "pixel/action-target-видалити-53454602-conditions.txt",
+      "sha256": "c55eb15c2d99fa38a18a1fd07ea231cb667b57508522e96f35a46eedbce315af",
+      "bytes": 588
+    },
+    {
+      "path": "pixel/action-target-видалити-53454602.png",
+      "sha256": "1b17b6d26783912816dc5cfb3ca6305a0db30ef02bf623a1ec8fe627879ff4c2",
+      "bytes": 186339,
+      "format": "PNG",
+      "width": 1344,
+      "height": 2992
+    },
+    {
+      "path": "pixel/action-target-видалити-53454602.txt",
+      "sha256": "de2b34ca2941c66541f4d8577bda33224455a75d36f991db2cad696cc23d5b02",
+      "bytes": 3682
+    },
+    {
+      "path": "pixel/action-target-скасувати-53482351-action.txt",
+      "sha256": "fdf41769e16db19fcbf533bcff8d4721daa4ced4d8a3cfd6f540875b2e0a8105",
+      "bytes": 1341
+    },
+    {
+      "path": "pixel/action-target-скасувати-53482351-conditions.txt",
+      "sha256": "4fdad2717276e9403c246cd967907a8477b44e6ac834dc9d789d364b682c6c35",
+      "bytes": 587
+    },
+    {
+      "path": "pixel/action-target-скасувати-53482351.png",
+      "sha256": "09cb04d519bf2bc26dbf1767f95451e574ef8b6accf8a00ab75cdb373db07e9f",
+      "bytes": 205063,
+      "format": "PNG",
+      "width": 1344,
+      "height": 2992
+    },
+    {
+      "path": "pixel/action-target-скасувати-53482351.txt",
+      "sha256": "732bbb24c4aeaaa2c8b96b7f63d02a05b583f830cf815fe4a8e324744adcb687",
+      "bytes": 4444
+    },
+    {
+      "path": "pixel/full-class-result.txt",
+      "sha256": "945e8ce7b892afbdbbfb7eae1a74ded079687bed9a6738be4c3ad74326456272",
+      "bytes": 90
+    },
+    {
+      "path": "pixel/runtime-result.txt",
+      "sha256": "1cd2f06feaae6d5dc7addfc9f0b6a501f73279459fc582a0f51164593b4b46fd",
+      "bytes": 85
+    },
+    {
+      "path": "samsung/S37-light-portrait-after-cancel-action.png",
+      "sha256": "abdf2fc4485d6eedfbf7508115fc0bb354c17685c8a3dd7f8be2e4d60c40a578",
+      "bytes": 75707,
+      "format": "PNG",
+      "width": 800,
+      "height": 1340
+    },
+    {
+      "path": "samsung/S37-light-portrait-after-cancel-action.txt",
+      "sha256": "db15b84c6fa6af275a0933bf8a7e58e51ffa569240934173f6b5c20714d03f98",
+      "bytes": 7211
+    },
+    {
+      "path": "samsung/S37-profile-deletion-empty-state.png",
+      "sha256": "b1dbdfb1cc4a54e6a242e9a3b39c09a9b8ca64b9f79f8156b339731547adf0f9",
+      "bytes": 61741,
+      "format": "PNG",
+      "width": 800,
+      "height": 1340
+    },
+    {
+      "path": "samsung/S37-profile-deletion-empty-state.txt",
+      "sha256": "dde5998fd0ccbb35ddff05fda16209ab2f0da8ff203df168bb5fbfd393a31855",
+      "bytes": 6238
+    },
+    {
+      "path": "samsung/action-target-видалити-1344729284-action.txt",
+      "sha256": "b39e0fbb64ebfd3b43fc77ef767ddbcfa45f9217de2722c0837a76e516d22053",
+      "bytes": 1032
+    },
+    {
+      "path": "samsung/action-target-видалити-1344729284-conditions.txt",
+      "sha256": "13a732654a81929d8026dab4db4424f35f89e39c994938fbee2c1174ccfc2d12",
+      "bytes": 691
+    },
+    {
+      "path": "samsung/action-target-видалити-1344729284.png",
+      "sha256": "66fa0f9a61b0bce9c9989fb8453155fed75a80de747112325e98c2dee7c16cf3",
+      "bytes": 66163,
+      "format": "PNG",
+      "width": 800,
+      "height": 1340
+    },
+    {
+      "path": "samsung/action-target-видалити-1344729284.txt",
+      "sha256": "bd79f9bfec34ed16b8bf87c71d48453c43e4aeb4bebbd14268da79ac6b6c7801",
+      "bytes": 3638
+    },
+    {
+      "path": "samsung/action-target-скасувати-1344747202-action.txt",
+      "sha256": "926d493ed88e5d9bd4d30c1db82447d4a73ad573d7dac2cfd6bf9eca0c1dc162",
+      "bytes": 1333
+    },
+    {
+      "path": "samsung/action-target-скасувати-1344747202-conditions.txt",
+      "sha256": "09ee663f8e4bfcf3c1b937e469b7e8fc470fa6919786a556892aa3f1e4ef4d87",
+      "bytes": 690
+    },
+    {
+      "path": "samsung/action-target-скасувати-1344747202.png",
+      "sha256": "ed6098d0149553519a7b8bdf679e79d61de2fecb69b177869510ff1dbb8d3c67",
+      "bytes": 68790,
+      "format": "PNG",
+      "width": 800,
+      "height": 1340
+    },
+    {
+      "path": "samsung/action-target-скасувати-1344747202.txt",
+      "sha256": "6e90e507cb8143d8aa549dfa47d8fe39eb887ffb2a1b6d23d1b694f3fabff6a0",
+      "bytes": 4386
+    },
+    {
+      "path": "samsung/full-class-result.txt",
+      "sha256": "38ec2f64df202c5a48decc93112e4f8732b43c16d11ba3fec2c46e462a001d13",
+      "bytes": 90
+    },
+    {
+      "path": "samsung/runtime-result.txt",
+      "sha256": "ea9000be74c74c216362af9523cfec0509c5d638d38443a9878836b567b21feb",
+      "bytes": 84
+    }
+  ]
+}

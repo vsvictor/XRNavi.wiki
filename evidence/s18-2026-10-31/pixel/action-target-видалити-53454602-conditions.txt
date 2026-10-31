@@ -1,0 +1,8 @@
+timestampMillis=1793465005078
+uptimeMillis=53454878
+device=Pixel 9 Pro XL
+Android=17
+configuration={1.0 255mcc6mnc [uk_UA,en_US,ru_UA] masculine ldltr sw354dp w354dp h787dp 608dpi nrml long compactNeeded hdr widecg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1344, 2992) mAppBounds=Rect(0, 0 - 1344, 2992) mMaxBounds=Rect(0, 0 - 1344, 2992) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.42173 fontWeightAdjustment=0}
+rootBounds=Rect(106, 1193 - 1237, 1907)
+theme=Light
+accessibilityServices=

@@ -1,0 +1,8 @@
+timestampMillis=1793464984735
+uptimeMillis=1344747356
+device=SM-X135F
+Android=16
+configuration={1.0 255mcc3mnc [uk_UA] ldltr sw601dp w601dp h1007dp 213dpi lrg long compactNeeded port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 800, 1340) mAppBounds=Rect(0, 0 - 800, 1340) mMaxBounds=Rect(0, 0 - 800, 1340) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0 mStageConfig=undefined mEmbedActivityMode=undefined mPopOver=off mOverlappingWithCutout=false} s.57400 fontWeightAdjustment=0 ff=0 bf=-1 bts=0 cst=1.0 nightDim=-1 themeSeq=0}
+rootBounds=Rect(27, 520 - 773, 839)
+theme=Light
+accessibilityServices=null

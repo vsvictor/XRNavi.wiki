@@ -1,0 +1,8 @@
+
+com.mobilespace.xrnavi.ProfileSettingsRuntimeTest:.......
+
+Time: 807,952
+
+OK (7 tests)
+
+
