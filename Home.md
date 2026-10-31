@@ -2,6 +2,7 @@ Welcome to the XRNavi wiki!
 
 ## Звіти
 
+- [S19–S20 — локальний каталог, деталі та чернетка S18 / Local catalog, details and S18 draft — 2026-10-31](S19-S20-Local-Catalog-Implementation-and-Verification-2026-10-31)
 - [S18 — локальний редактор проміжних зупинок: реалізація та перевірка — 30 жовтня 2026 року](S18-Route-Stops-Implementation-and-Verification-2026-10-30)
 - [S37 — візуальне зіставлення Figma та цільова адаптація UI — 29 жовтня 2026 року](S37-Figma-Visual-Comparison-2026-10-29)
 - [S37 — локальні збережені місця: реалізація та перевірки — 29 жовтня 2026 року](S37-Saved-Places-Implementation-and-Verification-2026-10-29)
