@@ -4,9 +4,9 @@
 
 **VoiceOver:** три UI-сценарії пройшли на фізичному iPhone 17 Pro та фізичному iPad mini 7 (A17 Pro): 3/3 на кожному пристрої, без помилок.
 
-**TalkBack:** завершеного проходу немає. Попередня спроба на Pixel зупинилася на системному екрані запиту дозволу; взаємодія з XRNavi та оголошення TalkBack не підтверджені.
+**TalkBack:** повного проходу немає. На фізичному Pixel 9 Pro XL (Android 17, `uk-UA`) XRNavi відкрився з увімкненим TalkBack. Знімок accessibility tree виявив потенційно немарковану кнопку «Увійти», але фактичні оголошення та активація з TalkBack не підтверджені.
 
-Цей звіт охоплює перевірку керування фокусом і UI-взаємодії під час активного VoiceOver. Він не підтверджує якість фактично почутих оголошень, доступність для TalkBack, підписання для Apple Team X9 або готовність до випуску.
+Цей звіт охоплює перевірку керування фокусом і UI-взаємодії під час активного VoiceOver та обмежене структурне спостереження Android accessibility tree. Він не підтверджує якість фактично почутих оголошень, повну доступність для TalkBack, підписання для Apple Team X9 або готовність до випуску.
 
 ## A — незалежно виконано: VoiceOver
 
@@ -34,9 +34,9 @@ VoiceOver був вимкнений до тестів, тимчасово вві
 
 ## D — TalkBack не завершено
 
-Раніше на Pixel TalkBack було ввімкнено для підготовки перевірки, але запуск XRNavi зупинився на системному екрані запиту дозволу. Проходу фокусом, активації дій або оцінювання озвучення в цьому стані не завершили. Відповідно, жодних TalkBack UI-тестів як успішних не зараховано.
+На фізичному Pixel 9 Pro XL (Android 17, `uk-UA`) TalkBack був активний, і XRNavi відкрився на екрані входу. У знімку accessibility tree поля електронної пошти й пароля представлені як `EditText`, а «Забули пароль?» — як підписана кнопка. «Увійти» натомість представлена фокусованим/клікабельним загальним `android.view.View` без тексту чи `contentDescription`; видимий текст «Увійти» є окремим нефокусованим дочірнім `TextView`. Це **потенційна проблема мітки**, виявлена структурним знімком, а не підтверджена оцінкою вимовленого оголошення.
 
-Поточний стан TalkBack на Pixel окремо в цьому циклі не перевірявся. Потрібен новий прохід на доступному пристрої: зафіксувати початковий стан, розібрати системний запит дозволу, пройти сценарії з реальним читачем і відновити початкові системні налаштування.
+ADB-тапи не дали змоги підтвердити переміщення accessibility-фокуса TalkBack до кнопки. Фактичні оголошення не записувалися й не оцінювалися, а дію через TalkBack не виконано. Тому прохід залишається **незавершеним** і жодних TalkBack UI-тестів як успішних не зараховано. Android debug build із поточним кодом зібрався успішно. Після перевірки TalkBack було вимкнено; `enabled_accessibility_services=null`, `touch_exploration_enabled=0` та `accessibility_enabled=0` перевірені.
 
 ## English
 
@@ -44,9 +44,9 @@ VoiceOver був вимкнений до тестів, тимчасово вві
 
 **VoiceOver:** all three UI scenarios passed on both a physical iPhone 17 Pro and a physical iPad mini 7 (A17 Pro): 3/3 per device, with no failures.
 
-**TalkBack:** no completed pass is available. The earlier attempt on a Pixel stopped at an Android system permission prompt; interaction with XRNavi and TalkBack announcements were not verified.
+**TalkBack:** no full pass is available. XRNavi opened with TalkBack enabled on a physical Pixel 9 Pro XL (Android 17, `uk-UA`). An accessibility-tree snapshot revealed a potentially unlabeled “Sign in” button, but spoken announcements and activation through TalkBack were not verified.
 
-This report covers focus navigation and UI interaction while VoiceOver was active. It does not confirm the quality of spoken announcements, TalkBack accessibility, Apple Team X9 signing, or release readiness.
+This report covers focus navigation and UI interaction while VoiceOver was active, plus a limited structural observation of the Android accessibility tree. It does not confirm the quality of spoken announcements, complete TalkBack accessibility, Apple Team X9 signing, or release readiness.
 
 ### A — independently completed: VoiceOver
 
@@ -74,6 +74,6 @@ VoiceOver was disabled before testing, temporarily enabled for the runs, and dis
 
 ### D — TalkBack not completed
 
-TalkBack was previously enabled on a Pixel in preparation for testing, but launching XRNavi stopped at an Android system permission prompt. Focus traversal, action activation, and spoken output were not assessed. No TalkBack UI test is counted as passed.
+TalkBack was active on a physical Pixel 9 Pro XL (Android 17, `uk-UA`), and XRNavi opened to the sign-in screen. In the accessibility-tree snapshot, the email and password fields appeared as `EditText` nodes and “Forgot password?” as a labeled button. “Sign in” appeared instead as a focusable/clickable generic `android.view.View` without text or `contentDescription`; its visible “Увійти” label appeared as a separate non-focusable child `TextView`. This is a **potential labeling issue** based on the structural snapshot, not a confirmed assessment of spoken output.
 
-The current TalkBack state on the Pixel was not checked during this cycle. A new run is needed on an available device: record the initial state, resolve the system permission prompt, test with the actual screen reader, and restore the original system settings afterward.
+ADB taps did not allow us to confirm TalkBack accessibility-focus movement to the button. Spoken output was not recorded or assessed, and no action was activated through TalkBack. The pass is therefore **incomplete**, and no TalkBack UI tests are counted as passed. The Android debug build with the current source compiled successfully. TalkBack was disabled after the check; `enabled_accessibility_services=null`, `touch_exploration_enabled=0`, and `accessibility_enabled=0` were verified.
